@@ -1,0 +1,2 @@
+'Nightfall.GLN.HasSplitExpansion.kronecker_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.split_tensor_product_formula_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]

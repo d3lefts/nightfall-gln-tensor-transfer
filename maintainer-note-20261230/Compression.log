@@ -1,0 +1,9 @@
+Compression.lean:12:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.compress_hull`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.near_kronecker_asymmetric_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.compress_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]
