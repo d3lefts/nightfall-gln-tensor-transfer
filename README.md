@@ -57,4 +57,4 @@ all eleven proof modules and the Solution entrypoint, and invokes the
 toolchain's official Comparator with both bundled independent kernels. On a
 warm runner the proof build should take minutes; cache recovery and the
 independent kernels can dominate, so budget 15–45 minutes provisionally.
-This workflow has not been dispatched. It never submits to Palomar.
+Run 3 passed the target build and all 12 kernel replays, but the Comparator rejected a universe-parameter naming mismatch in the Challenge definition. The Challenge-only repair and stricter audit are documented in receipts/PORT_STATUS.md; the new official Comparator run remains pending. This workflow never submits to Palomar.

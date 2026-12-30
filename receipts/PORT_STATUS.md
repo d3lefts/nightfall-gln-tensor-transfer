@@ -13,3 +13,18 @@ Both differences are now corrected. Expanded 11-endpoint v4.36.0 build and
 official Comparator remain pending, to be dispatched only by the root agent.
 Strict applicability witnesses were independently re-executed.
 No registration, global priority, RH or other qualitative arithmetic claim.
+
+Expanded run #3: clean target Lean 4.36.0 build passed (5749 jobs), all
+12 explicit kernel checks passed, all 11 endpoint axioms are the allowed
+standard three. Comparator got past all theorem types then rejected Hull's
+definition constant: the section's automatically allocated universe parameter
+names differed. Direct observation in local Lean 4.34.0: Challenge Hull had
+[u_4,u_5] while Solution Hull had [u_1,u_3]; three matrix definitions
+had [u_4,u_5] or [u_4,u_5,u_6] instead of [u_1,u_2] or [u_1,u_2,u_3].
+Challenge alone now defines Hull with explicit matching universes and isolates
+the vector section; no theorem, proof, or definition body changed. The
+separate-process 33-record type/body comparison preserving actual ordered
+universe names now matches byte-for-byte on 4.34.0, SHA-256
+cdcd5d4891c2b1ced9804df6ec43e7a03159e5f810a2e0e225a43769ec3001fa.
+The revised target CI additionally performs this stricter comparison before
+the unchanged official Comparator. No successful official run yet.

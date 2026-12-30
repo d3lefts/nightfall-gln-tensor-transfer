@@ -17,6 +17,12 @@ open Matrix Kronecker Finset
 namespace Nightfall.GLN
 noncomputable section
 
+namespace Fourier
+def Hull.{u_1, u_3} {ι : Type u_1} {R : Type u_3} [Fintype ι] [CommRing R] (H : ℝ) (F : Finset (ι → ℤ)) (T : ι → R) : Prop :=
+  ∀ ℓ : ι → ℤ, (∀ i, |(ℓ i : ℝ)| ≤ H) → (∀ f ∈ F, ∑ i, ℓ i * f i = 0) → ∑ i, (ℓ i : R) * T i = 0
+end Fourier
+
+section
 variable {ι κ : Type*} [Fintype ι] [Fintype κ]
 variable {K : Type*} [Field K] [charK : CharZero K]
 
@@ -26,10 +32,6 @@ def tensorPair (L : ι → κ → ℤ) (T : ι → K) (U : κ → K) : K :=
 def realPair (L : ι → κ → ℤ) (f : ι → ℤ) (v : κ → ℝ) : ℝ :=
   ∑ i, ∑ j, (L i j : ℝ) * (f i : ℝ) * v j
 
-namespace Fourier
-def Hull {ι R : Type*} [Fintype ι] [CommRing R] (H : ℝ) (F : Finset (ι → ℤ)) (T : ι → R) : Prop :=
-  ∀ ℓ : ι → ℤ, (∀ i, |(ℓ i : ℝ)| ≤ H) → (∀ f ∈ F, ∑ i, ℓ i * f i = 0) → ∑ i, (ℓ i : R) * T i = 0
-end Fourier
 
 include charK in
 theorem tensor_asymmetric_field
@@ -44,6 +46,8 @@ theorem tensor_asymmetric_field
     (hzero : ∀ f ∈ F, ∀ g ∈ G, realPair L f (fun j => (g j : ℝ)) = 0)
     (hT : Fourier.Hull (m^4) F T) (hU : Fourier.Hull (m^10) G U) :
     tensorPair L T U = 0 := by sorry
+
+end
 
 def BddMatrix {α β : Type*} (B : ℝ) (T : Matrix α β ℤ) : Prop :=
   ∀ i j, |(T i j : ℝ)| ≤ B
