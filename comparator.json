@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Nightfall.GLN.tensor_asymmetric_field",
+    "Nightfall.GLN.near_kronecker_asymmetric",
+    "Nightfall.GLN.near_kronecker_10",
+    "Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric",
+    "Nightfall.GLN.HasBoundedExpansion.kronecker_10"
+  ],
+  "definition_names": [
+    "Nightfall.GLN.tensorPair",
+    "Nightfall.GLN.realPair",
+    "Nightfall.GLN.Fourier.Hull",
+    "Nightfall.GLN.BddMatrix",
+    "Nightfall.GLN.matrixPair",
+    "Nightfall.GLN.NearMatrix",
+    "Nightfall.GLN.Pol",
+    "Nightfall.GLN.HasLogSizeLe",
+    "Nightfall.GLN.HasBoundedExpansion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

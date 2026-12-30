@@ -1,0 +1,1 @@
+The supplemental direct dual-environment Lean expression comparison was attempted with lean --run. The process was killed with exit 137 while loading both environments; no equality result was emitted. All five extracted Challenge statements and nine concrete definitions compile separately. Registry Comparator still required.
