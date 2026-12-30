@@ -3,6 +3,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Pow
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.FunProp
 public import Mathlib.Tactic.Ring
