@@ -1,1 +1,0 @@
-'Nightfall.GLN.HasBoundedExpansion.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

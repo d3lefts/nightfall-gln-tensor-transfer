@@ -9,7 +9,7 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "Solution"
-globs = ["Solution", "ArithmeticRecovery", "ArithmeticTensor", "SplitArithmetic", "BoundedExpansion", "GLNMatrixAdapter", "FullTransfer", "SharpBohr", "SharpCos", "AsymmetricContraction", "AsymmetricChain", "AsymmetricParameters"]
+globs = ["Solution", "GLNExactPrice", "GLNComplete", "GLNQuantitative"]
 
 [[lean_lib]]
 name = "Challenge"

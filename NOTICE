@@ -1,0 +1,9 @@
+NIGHTFALL Research, Devin J. Wright, 2026
+
+This distribution includes material adapted from GLN.
+https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451
+Apache License 2.0.
+
+The matrix pairing and bounded annihilation predicate are adapted from the GLN framework. The price and cutting-plane analysis addresses a finite recovery problem.
+Uses the same matrix conventions. The prior submission concerns tensor transference, with different theorem statements.
+https://github.com/d3lefts/nightfall-gln-tensor-transfer/tree/5839f0d7f04ab29d34d022d5eac861ea94f7e597

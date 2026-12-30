@@ -1,2 +1,0 @@
-'Nightfall.GLN.HasBoundedExpansion.kronecker_unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Nightfall.GLN.tensor_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

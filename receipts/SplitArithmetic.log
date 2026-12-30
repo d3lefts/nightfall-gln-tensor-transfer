@@ -1,3 +1,0 @@
-'Nightfall.GLN.HasSplitExpansion.kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Nightfall.GLN.HasSplitExpansion.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Nightfall.GLN.split_tensor_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,128 +1,97 @@
-version: "v0.4"
+version: v0.4
 project:
-  name: "Quantitative asymmetric tensor transference"
-  description: >-
-    An explicit height-m annihilator theorem for Kronecker products over any
-    characteristic-zero field: input heights m^4 and m^10 suffice for m >= 2.
-    In the symmetric GLN matrix statement, exponent 10 suffices in place of
-    the original proof's witness 70. The flattened theorem also drops the
-    cardinality bound on the first dictionary.
-  authors: ["Devin J. Wright"]
-  license: "Apache-2.0"
-  responsible_maintainers: ["Devin J. Wright"]
+  name: One-equation compression of cutting-plane proofs and exact prices for bounded integer
+    tests
+  description: For a finite integral inequality system with coordinate bounds available before
+    rounding, any nonempty finite list of homogeneous equations can be replaced by one equation
+    in the same coordinates. This preserves every integral upper bound derivable at every positive
+    depth and the corresponding Chvátal–Gomory closures. For finite priced matrix dictionaries
+    at fixed height at least one, a single family of exactly d bounded tests prices all targets
+    in d coordinates over every characteristic-zero field. The development also treats rational
+    residual certificates, sharp separations and quotient bounds. Dimension-only upper bounds
+    on proof depth assume an explicit geometric width statement. The numerical lower implication
+    requires signed feasible points and support conditions.
+  authors:
+  - Devin J. Wright
+  license: Apache-2.0
+  responsible_maintainers:
+  - Devin J. Wright
 classification:
-  arxiv: ["math.NT", "math.FA"]
-  msc2020: ["11J25", "15A69", "42A99", "03B35"]
+  arxiv:
+  - math.OC
+  - math.CO
+  - math.NT
+  msc2020:
+  - 90C10
+  - 90C57
+  - 11H06
+  - 03B35
 sources:
-  - title: "GLN: Approximate spans and tensor products"
-    type: formalization
-    id: "https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451"
-    relationship: adapts
-    location: "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/BohrTransference.lean and TensorProduct.lean; Ladders/Defs.lean; ComplexityCalculus/Expansion.lean and ComplexityCalculus/ProductFormula.lean"
-    license: "Apache-2.0"
-    author_endorsement: not-contacted
-    note: "Source of Fourier averaging argument, near-span definitions, and original symmetric tensor theorem. New explicit constants and asymmetric transfer are NIGHTFALL's strengthening."
-  - title: "NIGHTFALL quantitative tensor consolidation and formalization"
-    type: formalization
-    id: "https://github.com/d3lefts/d3lefts/tree/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/external-methods/gln-20261229"
-    relationship: formalizes
-    note: "Prior Lean 4.34.0 source and seven successful kernel replays; this package ports the same proofs for registry-compatible module structure."
+- title: GLN approximate spans, tensor products and the finite product formula
+  type: other
+  id: https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451
+  relationship: adapts
+  location: GaussianModel/Foundations/CostComplexityMeasures
+  license: Apache-2.0
+  note: The matrix pairing and bounded annihilation predicate are adapted from the GLN framework.
+    The price and cutting-plane analysis addresses a finite recovery problem.
+- title: NIGHTFALL quantitative asymmetric tensor transference
+  type: other
+  id: https://github.com/d3lefts/nightfall-gln-tensor-transfer/tree/5839f0d7f04ab29d34d022d5eac861ea94f7e597
+  relationship: adapts
+  note: Uses the same matrix conventions. The prior submission concerns tensor transference,
+    with different theorem statements.
+- title: On the convergence of the affine hull of the Chvátal-Gomory closures
+  type: paper
+  id: https://arxiv.org/abs/1210.6280
+  relationship: background
+- title: Polynomial-time aggregation of integer programming problems
+  type: paper
+  id: https://www2.eecs.berkeley.edu/Pubs/TechRpts/1980/Archive/ERL-m-80-2.pdf
+  relationship: background
+- title: The flatness and subspace flatness conjectures
+  type: paper
+  id: https://arxiv.org/abs/2612.28987
+  relationship: background
 related_formalizations:
-  - id: "https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451"
-    relationship: adapts
-    note: "Only the approximate-span tensor transfer mechanism, not the full GLN project."
+- id: https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451
+  relationship: adapts
+  note: The matrix pairing and bounded annihilation predicate are adapted from the GLN framework.
+    The price and cutting-plane analysis addresses a finite recovery problem.
+- id: https://github.com/d3lefts/nightfall-gln-tensor-transfer/tree/5839f0d7f04ab29d34d022d5eac861ea94f7e597
+  relationship: builds-on
+  note: Uses the same matrix conventions. The prior submission concerns tensor transference,
+    with different theorem statements.
 status:
-  scope: >-
-    Eleven precise theorem statements and their proof development. Original
-    matrix quantifier order and both dictionary size bounds retained in matrix
-    endpoints; the flattened endpoint removes first-dictionary size bound.
-    The two bounded-expansion endpoints give the actual GLN consumer 4H/10H and 10H/10H. Six additional endpoints extend arithmetic coefficient recovery to unequal place-wise budgets, then split summand counts from dictionary cardinalities. The finite product formula has an explicit strict summed margin and a dictionary cardinality bound. Does not establish optimal exponents, a new qualitative arithmetic theorem, RH, or Langlands.
-    This is a port of the successful historical v4.34.0 proof, with the target
-    v4.36.0 release build and registry Comparator verification pending.
+  scope: Finite matrix recovery and cutting-plane proofs. Prices use a maximum individual offer
+    cost. Compression may increase coefficients and change depth zero. The depth theorem assumes
+    EmptyFlat. The support-based lower implication leaves the existence of the input body to
+    a separate written argument.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
 automation:
   methods:
-    - method: agent
-      models: []
-      framework: "ChatGPT multi-agent research workflow"
-      tool_setup: "Lean, Mathlib, source inspection, independent kernel replay, Python exact arithmetic and statement extraction"
-      cost:
-        wall_time: "not tracked"
-        spend_usd: "subscription-based"
-        hardware: "cloud computer"
-      prompting_notes: "Develop sharper Fourier and asymmetric rounding estimates; prove exact field and matrix endpoints."
-  spend_usd: "subscription-based"
-  notes: "AI-assisted research and formalization directed by Devin J. Wright; exact model identifier not established in package. Human approval for packaging is not claimed as independent mathematical review."
+  - method: agent
+    framework: OpenAI ChatGPT and Codex
+    tool_setup: Multi-agent mathematical development, Lean 4 and Mathlib, declaration extraction
+      and comparison, Python checks
+  notes: Devin J. Wright directed the investigation. AI agents made substantive mathematical
+    and formal contributions, including proof discovery, Lean implementation, checking, statement
+    selection and preparation for submission. Exact historical model identifiers and cost were
+    not recorded.
 fidelity:
-  divergences: >-
-    GLN's source uses existential exponent C with witness 70; this package proves
-    explicit 4/10 asymmetric and 10/10 symmetric thresholds under identical matrix
-    assumptions. Additional flattened version lacks first dictionary cardinality
-    bound. Definitions are renamed and copied faithfully; Fourier threshold,
-    parameter estimates, discrete rounding chain and arbitrary-field assembly are
-    strengthened. No claim is made about formalizing GLN as a whole.
+  divergences: Finite matrix recovery and cutting-plane proofs. Prices use a maximum individual
+    offer cost. Compression may increase coefficients and change depth zero. The depth theorem
+    assumes EmptyFlat. The support-based lower implication leaves the existence of the input
+    body to a separate written argument.
 review:
-  status: "self-assessed; historical independent kernel replay"
-  reviewers: ["NIGHTFALL AI-assisted internal verification"]
-  notes: "Historical source built with Lean 4.34.0 and all seven modules independently passed leanchecker; target release verification remains pending. No external peer review or Palomar registration claimed."
-alignment:
-  namespace: "Nightfall.GLN"
-  statements:
-    - source: "NIGHTFALL quantitative tensor consolidation, flattened asymmetric field theorem"
-      lean: "Nightfall.GLN.tensor_asymmetric_field"
-      module: "FullTransfer"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "The first dictionary cardinality bound is absent."
-    - source: "GLN near_kronecker, strengthened to asymmetric 4/10"
-      lean: "Nightfall.GLN.near_kronecker_asymmetric"
-      module: "GLNMatrixAdapter"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Actual Mathlib Kronecker matrix product."
-    - source: "GLN near_kronecker, strengthened to explicit C = 10"
-      lean: "Nightfall.GLN.near_kronecker_10"
-      module: "GLNMatrixAdapter"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Explicit witness, not an optimality claim."
-    - source: "GLN HasBoundedExpansion.kronecker, strengthened to 4H/10H"
-      lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric"
-      module: "BoundedExpansion"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Direct expansion consumer."
-    - source: "GLN HasBoundedExpansion.kronecker, explicit symmetric 10H"
-      lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_10"
-      module: "BoundedExpansion"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Direct expansion consumer; no new qualitative downstream arithmetic claim."
-    - source: "GLN ProductFormula and Expansion, strengthened: Finite heterogeneous coefficient recovery"
-      lean: "Nightfall.GLN.HasBoundedExpansion.product_formula"
-      module: "ArithmeticRecovery"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Finite heterogeneous coefficient recovery."
-    - source: "GLN ProductFormula and Expansion, strengthened: Unequal local cutoff and expansion budgets"
-      lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_unequal"
-      module: "ArithmeticTensor"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Unequal local cutoff and expansion budgets."
-    - source: "GLN ProductFormula and Expansion, strengthened: Unequal-budget tensor coefficient recovery"
-      lean: "Nightfall.GLN.tensor_product_formula"
-      module: "ArithmeticTensor"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Unequal-budget tensor coefficient recovery."
-    - source: "GLN ProductFormula and Expansion, strengthened: Split term and dictionary budget transfer"
-      lean: "Nightfall.GLN.HasSplitExpansion.kronecker"
-      module: "SplitArithmetic"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Split term and dictionary budget transfer."
-    - source: "GLN ProductFormula and Expansion, strengthened: Product formula margin depends on term count alone"
-      lean: "Nightfall.GLN.HasSplitExpansion.product_formula"
-      module: "SplitArithmetic"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Product formula margin depends on term count alone."
-    - source: "GLN ProductFormula and Expansion, strengthened: Combined split tensor coefficient recovery"
-      lean: "Nightfall.GLN.split_tensor_product_formula"
-      module: "SplitArithmetic"
-      status: "proved in historical source; expanded registry Comparator pending"
-      note: "Combined split tensor coefficient recovery."
-acknowledgements: "GLN authors and contributors for the original theorem and Fourier method, Lean and Mathlib developers, and AI research and verification assistance."
+  status: agent-reviewed
+  notes: Separate AI agents reviewed the proof arguments and checked the lower-bound schedule.
+    The research notes distinguish written results from the Lean endpoints. This is not independent
+    human peer review.
+acknowledgements: The GLN authors and contributors for the bounded annihilator framework, and
+  the developers of Lean and Mathlib.
