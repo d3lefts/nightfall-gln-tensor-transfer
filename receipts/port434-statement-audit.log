@@ -1,5 +1,0 @@
-Independent separate-environment canonical expression audit (Lean 4.34.0):
-11 theorem types; 11 definition types and values; alpha binder and universe parameter normalization; metadata removed.
-fe7949454c48a0ff9c43d1a143effd369bf6d2344edce209116e27c1ba117777  Challenge.canonical-expression-dump
-fe7949454c48a0ff9c43d1a143effd369bf6d2344edce209116e27c1ba117777  Solution.canonical-expression-dump
-PASS: byte-identical canonical expression trees (33 records).

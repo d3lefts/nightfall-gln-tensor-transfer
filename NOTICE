@@ -1,0 +1,9 @@
+NIGHTFALL Research, Devin J. Wright, 2026
+
+This distribution includes material adapted from GLN.
+https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451
+Apache License 2.0.
+
+The approximate-span definition and Fourier argument are adapted from GLN. The cutoff and coefficient estimates are strengthened.
+Uses the verified tensor and expansion proof modules as a starting point. The previous asymmetric cutoffs were 4 and 10.
+https://github.com/d3lefts/nightfall-gln-tensor-transfer/tree/5839f0d7f04ab29d34d022d5eac861ea94f7e597

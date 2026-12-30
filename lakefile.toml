@@ -1,5 +1,5 @@
 name = "nightfallGLN"
-version = "0.1.0"
+version = "0.2.0"
 defaultTargets = ["Solution", "Challenge"]
 
 [[require]]
@@ -9,7 +9,7 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "Solution"
-globs = ["Solution", "ArithmeticRecovery", "ArithmeticTensor", "SplitArithmetic", "BoundedExpansion", "GLNMatrixAdapter", "FullTransfer", "SharpBohr", "SharpCos", "AsymmetricContraction", "AsymmetricChain", "AsymmetricParameters"]
+globs = ["Arithmetic7", "ArithmeticRecovery", "ArithmeticTensor", "AsymmetricChain", "AsymmetricContraction", "AsymmetricParameters", "BoundedExpansion", "CoefficientSupport", "Compression", "DirichletApprox", "DirichletKernel", "DirichletParameters", "FullTransfer", "GLNMatrixAdapter", "MatchedCoefficient", "MixedPlaceRecovery", "SharpBohr", "SharpCos", "SmallDimension", "Solution", "SplitArithmetic", "Transfer7"]
 
 [[lean_lib]]
 name = "Challenge"
