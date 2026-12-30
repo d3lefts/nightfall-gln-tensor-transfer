@@ -1,0 +1,114 @@
+module
+import Solution
+import Lean
+
+open Lean Elab Command
+partial def clean : Expr → Expr
+  | .lam _ t b i => .lam Name.anonymous (clean t) (clean b) i
+  | .forallE _ t b i => .forallE Name.anonymous (clean t) (clean b) i
+  | .letE _ t v b n => .letE Name.anonymous (clean t) (clean v) (clean b) n
+  | .mdata _ e => clean e
+  | .app a b => .app (clean a) (clean b)
+  | .proj n i e => .proj n i (clean e)
+  | e => e
+def canon (e : Expr) (ps : List Name) : Expr :=
+  clean (e.instantiateLevelParams ps ((List.range ps.length).map fun i => Level.param (Name.num Name.anonymous i)))
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.tensor_asymmetric_field | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.tensor_asymmetric_field " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.near_kronecker_asymmetric | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.near_kronecker_asymmetric " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.near_kronecker_10 | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.near_kronecker_10 " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasBoundedExpansion.kronecker_10 | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasBoundedExpansion.kronecker_10 " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasBoundedExpansion.product_formula | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasBoundedExpansion.product_formula " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasBoundedExpansion.kronecker_unequal | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasBoundedExpansion.kronecker_unequal " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.tensor_product_formula | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.tensor_product_formula " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasSplitExpansion.kronecker | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasSplitExpansion.kronecker " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasSplitExpansion.product_formula | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasSplitExpansion.product_formula " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.split_tensor_product_formula | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.split_tensor_product_formula " ++ (repr (canon ci.type ci.levelParams)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.tensorPair | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.tensorPair " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.tensorPair " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.realPair | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.realPair " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.realPair " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.Fourier.Hull | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.Fourier.Hull " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.Fourier.Hull " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.BddMatrix | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.BddMatrix " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.BddMatrix " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.matrixPair | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.matrixPair " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.matrixPair " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.NearMatrix | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.NearMatrix " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.NearMatrix " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.Pol | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.Pol " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.Pol " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasLogSizeLe | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasLogSizeLe " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.HasLogSizeLe " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasBoundedExpansion | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasBoundedExpansion " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.HasBoundedExpansion " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.TensorCost | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.TensorCost " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.TensorCost " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.GLN.HasSplitExpansion | throwError "missing"
+  liftIO <| IO.println ("TYPE Nightfall.GLN.HasSplitExpansion " ++ (repr (canon ci.type ci.levelParams)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.GLN.HasSplitExpansion " ++ (repr (canon d.value ci.levelParams)).pretty)
+  | _ => throwError "not definition"

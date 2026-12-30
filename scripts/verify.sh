@@ -7,7 +7,7 @@ lean --version
 lake --version
 lake exe cache get
 lake build
-for module in AsymmetricContraction AsymmetricChain AsymmetricParameters SharpCos SharpBohr FullTransfer GLNMatrixAdapter BoundedExpansion Solution; do
+for module in AsymmetricContraction AsymmetricChain AsymmetricParameters SharpCos SharpBohr FullTransfer GLNMatrixAdapter BoundedExpansion ArithmeticRecovery ArithmeticTensor SplitArithmetic Solution; do
   lake env leanchecker --verbose "$module"
   printf "KERNEL REPLAY %s EXIT 0\n" "$module"
 done

@@ -19,6 +19,8 @@ be replaced by 10; minimality of 10 is not asserted.
 
 The actual GLN bounded-expansion tensor consumer also has explicit input cutoffs 4H/10H and 10H/10H; the output cutoff is H. This improves the quantitative consumer bound without establishing new downstream arithmetic conclusions.
 
+The arithmetic extension gives the finite coefficient product formula with unequal place-wise budgets and a stronger separation of summand budgets t from dictionary budgets s. For each place, the cutoff requirements are 4H and 10H, with s,s' ≤ H and no t ≤ H condition. The strict arithmetic margin depends on t+t' alone, while the output dictionary bound is Σ exp(t+t') exp(s+s'). The accompanying exact integral witnesses and scope analysis are documented in GLN_FINITE_ARITHMETIC_ESTIMATE.md.
+
 The proof uses a sharpened central-binomial bound and Gaussian cosine estimate
 in the adapted Fourier averaging argument. Consecutive rounded approximants
 have integer differences within a small margin of the dictionary span.
@@ -34,10 +36,10 @@ This preparation copy uses the registry-supported Lean 4.36.0 with canonical
 Mathlib v4.36.0, exact commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
 Run `scripts/verify.sh` in an environment with this toolchain, Mathlib cache,
 and bubblewrap support. The independent Challenge imports only Mathlib and
-states all five endpoints with their concrete definitions. The Solution
+states all eleven endpoints with their concrete definitions. The Solution
 imports the actual proofs, never Challenge. Historical receipts are in
 `receipts/`; they are not a claim that the new release build has passed.
-The new release build and Comparator must succeed before submission.
+The expanded eleven-endpoint release build and Comparator must succeed before submission. An earlier five-endpoint port passed the Lean 4.36.0 build and kernel replay but failed statement comparison; see the distinct run 2 receipt.
 The registry's intake is https://submit.palomar-registry.org/ and is not
 authorized by mere completion of this preparation copy.
 
@@ -51,7 +53,7 @@ not occurred.
 
 The manually triggered workflow is capped at 60 minutes. It installs the
 pinned toolchain, restores Mathlib's cache, builds the project, kernel-replays
-all eight proof modules and the Solution entrypoint, and invokes the
+all eleven proof modules and the Solution entrypoint, and invokes the
 toolchain's official Comparator with both bundled independent kernels. On a
 warm runner the proof build should take minutes; cache recovery and the
 independent kernels can dominate, so budget 15–45 minutes provisionally.

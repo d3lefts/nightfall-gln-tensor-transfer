@@ -1,1 +1,5 @@
-The supplemental direct dual-environment Lean expression comparison was attempted with lean --run. The process was killed with exit 137 while loading both environments; no equality result was emitted. All five extracted Challenge statements and nine concrete definitions compile separately. Registry Comparator still required.
+Independent separate-environment canonical expression audit (Lean 4.34.0):
+11 theorem types; 11 definition types and values; alpha binder and universe parameter normalization; metadata removed.
+fe7949454c48a0ff9c43d1a143effd369bf6d2344edce209116e27c1ba117777  Challenge.canonical-expression-dump
+fe7949454c48a0ff9c43d1a143effd369bf6d2344edce209116e27c1ba117777  Solution.canonical-expression-dump
+PASS: byte-identical canonical expression trees (33 records).

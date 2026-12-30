@@ -1,0 +1,3 @@
+{'m': 16, 'n': 7, 'dictionary_size': 6, 'primitive_annihilator_height': 16777216, 'passes_height_m4': True, 'passes_height_m10': False, 'passes_height_m70': False, 'nonzero_bounded_output_test': True, 'output_in_exact_span': False, 'dictionary_entry_bound': 16}
+{'m': 16, 'n': 16, 'dictionary_size': 15, 'primitive_annihilator_height': 1152921504606846976, 'passes_height_m4': True, 'passes_height_m10': True, 'passes_height_m70': False, 'nonzero_bounded_output_test': True, 'output_in_exact_span': False, 'dictionary_entry_bound': 16}
+Both tensor examples have a nontrivial output test family and targets outside the exact span.

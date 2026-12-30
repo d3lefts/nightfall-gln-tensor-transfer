@@ -18,7 +18,7 @@ sources:
     type: formalization
     id: "https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451"
     relationship: adapts
-    location: "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/BohrTransference.lean and TensorProduct.lean; Ladders/Defs.lean"
+    location: "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/BohrTransference.lean and TensorProduct.lean; Ladders/Defs.lean; ComplexityCalculus/Expansion.lean and ComplexityCalculus/ProductFormula.lean"
     license: "Apache-2.0"
     author_endorsement: not-contacted
     note: "Source of Fourier averaging argument, near-span definitions, and original symmetric tensor theorem. New explicit constants and asymmetric transfer are NIGHTFALL's strengthening."
@@ -33,10 +33,10 @@ related_formalizations:
     note: "Only the approximate-span tensor transfer mechanism, not the full GLN project."
 status:
   scope: >-
-    Five precise theorem statements and their proof development. Original
+    Eleven precise theorem statements and their proof development. Original
     matrix quantifier order and both dictionary size bounds retained in matrix
     endpoints; the flattened endpoint removes first-dictionary size bound.
-    The two bounded-expansion endpoints give the actual GLN consumer 4H/10H and 10H/10H. Does not establish optimality of exponents or a downstream arithmetic result.
+    The two bounded-expansion endpoints give the actual GLN consumer 4H/10H and 10H/10H. Six additional endpoints extend arithmetic coefficient recovery to unequal place-wise budgets, then split summand counts from dictionary cardinalities. The finite product formula has an explicit strict summed margin and a dictionary cardinality bound. Does not establish optimal exponents, a new qualitative arithmetic theorem, RH, or Langlands.
     This is a port of the successful historical v4.34.0 proof, with the target
     v4.36.0 release build and registry Comparator verification pending.
   sorry_count: 0
@@ -73,26 +73,56 @@ alignment:
     - source: "NIGHTFALL quantitative tensor consolidation, flattened asymmetric field theorem"
       lean: "Nightfall.GLN.tensor_asymmetric_field"
       module: "FullTransfer"
-      status: "proved in historical source; target port pending"
+      status: "proved in historical source; expanded registry Comparator pending"
       note: "The first dictionary cardinality bound is absent."
     - source: "GLN near_kronecker, strengthened to asymmetric 4/10"
       lean: "Nightfall.GLN.near_kronecker_asymmetric"
       module: "GLNMatrixAdapter"
-      status: "proved in historical source; target port pending"
+      status: "proved in historical source; expanded registry Comparator pending"
       note: "Actual Mathlib Kronecker matrix product."
     - source: "GLN near_kronecker, strengthened to explicit C = 10"
       lean: "Nightfall.GLN.near_kronecker_10"
       module: "GLNMatrixAdapter"
-      status: "proved in historical source; target port pending"
+      status: "proved in historical source; expanded registry Comparator pending"
       note: "Explicit witness, not an optimality claim."
     - source: "GLN HasBoundedExpansion.kronecker, strengthened to 4H/10H"
       lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric"
       module: "BoundedExpansion"
-      status: "proved in historical source; target port pending"
+      status: "proved in historical source; expanded registry Comparator pending"
       note: "Direct expansion consumer."
     - source: "GLN HasBoundedExpansion.kronecker, explicit symmetric 10H"
       lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_10"
       module: "BoundedExpansion"
-      status: "proved in historical source; target port pending"
+      status: "proved in historical source; expanded registry Comparator pending"
       note: "Direct expansion consumer; no new qualitative downstream arithmetic claim."
+    - source: "GLN ProductFormula and Expansion, strengthened: Finite heterogeneous coefficient recovery"
+      lean: "Nightfall.GLN.HasBoundedExpansion.product_formula"
+      module: "ArithmeticRecovery"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Finite heterogeneous coefficient recovery."
+    - source: "GLN ProductFormula and Expansion, strengthened: Unequal local cutoff and expansion budgets"
+      lean: "Nightfall.GLN.HasBoundedExpansion.kronecker_unequal"
+      module: "ArithmeticTensor"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Unequal local cutoff and expansion budgets."
+    - source: "GLN ProductFormula and Expansion, strengthened: Unequal-budget tensor coefficient recovery"
+      lean: "Nightfall.GLN.tensor_product_formula"
+      module: "ArithmeticTensor"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Unequal-budget tensor coefficient recovery."
+    - source: "GLN ProductFormula and Expansion, strengthened: Split term and dictionary budget transfer"
+      lean: "Nightfall.GLN.HasSplitExpansion.kronecker"
+      module: "SplitArithmetic"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Split term and dictionary budget transfer."
+    - source: "GLN ProductFormula and Expansion, strengthened: Product formula margin depends on term count alone"
+      lean: "Nightfall.GLN.HasSplitExpansion.product_formula"
+      module: "SplitArithmetic"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Product formula margin depends on term count alone."
+    - source: "GLN ProductFormula and Expansion, strengthened: Combined split tensor coefficient recovery"
+      lean: "Nightfall.GLN.split_tensor_product_formula"
+      module: "SplitArithmetic"
+      status: "proved in historical source; expanded registry Comparator pending"
+      note: "Combined split tensor coefficient recovery."
 acknowledgements: "GLN authors and contributors for the original theorem and Fourier method, Lean and Mathlib developers, and AI research and verification assistance."

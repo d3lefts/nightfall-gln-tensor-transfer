@@ -1,12 +1,15 @@
-Historical Lean 4.34.0: 8 substantive modules compiled and kernel replayed
-(7 original transfer modules plus the new bounded-expansion consumer).
-Module-system preparation copy: Challenge, all 8 substantive proof modules
-and Solution compiled on Lean 4.34.0. Solution's five endpoints report only
-the standard three axioms. The supplemental dual-environment audit ran out of
-memory (exit 137); no successful comparator claim is made. The archived
-historical kernel receipts remain distinct from this preparation copy.
-Target Lean 4.36.0 preflight stopped before building because the installed
-toolchain is 4.34.0. The matching Mathlib cache exists, but no compatible
-executable is installed and local storage cannot accommodate its full
-extraction; attempted GitHub HEAD timed out. A manually dispatched CI workflow
-is prepared but not run. Registry submission not performed.
+Historical Lean 4.34.0: 11 substantive proof modules compiled and kernel replayed
+(7 transfer modules, bounded-expansion consumer, 3 finite arithmetic modules).
+Expanded module-system preparation copy: Challenge, all 11 substantive modules
+and Solution compiled on Lean 4.34.0. All eleven solution endpoints report only
+the standard three axioms. Separate-process canonical expression-tree audit
+shows exact byte equality of all 11 theorem types, 11 definition types and
+11 definition values after binder/universe normalization and metadata removal.
+This is a supplemental local alignment check, not the official Comparator.
+The previous five-endpoint target 4.36.0 run #2 passed clean build and all
+9 module replays, but Comparator failed on the field endpoint due to actual
+Challenge binder differences (omitted CharZero and different Hull argument order).
+Both differences are now corrected. Expanded 11-endpoint v4.36.0 build and
+official Comparator remain pending, to be dispatched only by the root agent.
+Strict applicability witnesses were independently re-executed.
+No registration, global priority, RH or other qualitative arithmetic claim.

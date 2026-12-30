@@ -6,7 +6,13 @@
     "Nightfall.GLN.near_kronecker_asymmetric",
     "Nightfall.GLN.near_kronecker_10",
     "Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric",
-    "Nightfall.GLN.HasBoundedExpansion.kronecker_10"
+    "Nightfall.GLN.HasBoundedExpansion.kronecker_10",
+    "Nightfall.GLN.HasBoundedExpansion.product_formula",
+    "Nightfall.GLN.HasBoundedExpansion.kronecker_unequal",
+    "Nightfall.GLN.tensor_product_formula",
+    "Nightfall.GLN.HasSplitExpansion.kronecker",
+    "Nightfall.GLN.HasSplitExpansion.product_formula",
+    "Nightfall.GLN.split_tensor_product_formula"
   ],
   "definition_names": [
     "Nightfall.GLN.tensorPair",
@@ -17,7 +23,9 @@
     "Nightfall.GLN.NearMatrix",
     "Nightfall.GLN.Pol",
     "Nightfall.GLN.HasLogSizeLe",
-    "Nightfall.GLN.HasBoundedExpansion"
+    "Nightfall.GLN.HasBoundedExpansion",
+    "Nightfall.GLN.TensorCost",
+    "Nightfall.GLN.HasSplitExpansion"
   ],
   "permitted_axioms": [
     "propext",
