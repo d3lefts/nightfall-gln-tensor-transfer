@@ -1,0 +1,74 @@
+name: Native GLN spectral comparison
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/native-spectral.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [baseline, patched]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install exact Lean toolchain
+        run: |
+          set -euo pipefail
+          if ! command -v elan >/dev/null; then
+            curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+            export PATH="$HOME/.elan/bin:$PATH"
+            echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          fi
+          elan toolchain install "$(cat lean-toolchain)"
+      - name: Verify selected native proof cone
+        run: |
+          set -euo pipefail
+          bash run-native.sh "${{ matrix.mode }}" work 2>&1 | tee native-run.log
+      - name: Save exact verification receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-${{ matrix.mode }}
+          path: |
+            native-run.log
+            work/toolchain.log
+            work/build.log
+            work/native-endpoints.log
+            work/new-endpoints.log
+          retention-days: 3
+          if-no-files-found: warn
+  compare:
+    needs: native
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-baseline
+          path: baseline
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-patched
+          path: patched
+      - name: Require identical native endpoint statements and standard axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          diff -u baseline/work/native-endpoints.log patched/work/native-endpoints.log
+          python - <<'PY'
+          from pathlib import Path
+          for p,count in [('baseline/work/native-endpoints.log',6), ('patched/work/native-endpoints.log',6), ('patched/work/new-endpoints.log',2)]:
+              lines=[s for s in Path(p).read_text().splitlines() if 'depends on axioms:' in s]
+              assert len(lines)==count,(p,lines)
+              for s in lines:
+                  ax=s.split('depends on axioms:',1)[1].strip(' []')
+                  allowed={'propext','Classical.choice','Quot.sound'}
+                  assert all(a.strip().split('.{')[0] in allowed for a in ax.split(',') if a.strip()),s
+          print('Exact endpoint printouts match and all eight axiom sets pass.')
+          PY

@@ -1,0 +1,911 @@
+{
+  "gln_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "file_count": 129,
+  "files": [
+    {
+      "module": "ForMathlib.Analysis.Integral.LayerCake",
+      "path": "ForMathlib/Analysis/Integral/LayerCake.lean",
+      "git_blob": "f6a604a02d1507b4ae2d9536f2c9dcaf9e8ec855",
+      "sha256": "e538970f3246d6b693f1a23adf38acc39704b33531c0ed772c0deddf7e436842",
+      "bytes": 9930
+    },
+    {
+      "module": "ForMathlib.Analysis.RealVariable.Superadditive",
+      "path": "ForMathlib/Analysis/RealVariable/Superadditive.lean",
+      "git_blob": "3c2dcdd4fae8614e56c4ab18b0ba46bda4abcc8a",
+      "sha256": "8b913a9665e4ed8ed81f504a2747181e2966525fcce58d353165a3f30336777f",
+      "bytes": 1944
+    },
+    {
+      "module": "ForMathlib.Analysis.RealVariable.Supergradient",
+      "path": "ForMathlib/Analysis/RealVariable/Supergradient.lean",
+      "git_blob": "91493671d6411e81026fe7f9875eba161b1c7a71",
+      "sha256": "78c01b97c26b30bc0cd72e2cfbcea546c77fed1aee7101be0a4bc992d2350423",
+      "bytes": 1623
+    },
+    {
+      "module": "ForMathlib.Analysis.SumBounds",
+      "path": "ForMathlib/Analysis/SumBounds.lean",
+      "git_blob": "83c402b96495164f142716ab9d09a35596506574",
+      "sha256": "66d80ce663206130e9c9b71e6228f2575b132c008224fdaf225d3ed9208f7fc0",
+      "bytes": 4101
+    },
+    {
+      "module": "ForMathlib.Analysis.TensorPowerTrick",
+      "path": "ForMathlib/Analysis/TensorPowerTrick.lean",
+      "git_blob": "7327a50d92aab6adf1a49cf70a1b2f57f2493566",
+      "sha256": "2df11c1533d88f2859e5006450d4923e715b6875d2004be718351ae1e76303c0",
+      "bytes": 3634
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Associativity",
+      "path": "ForMathlib/CatZeroCone/Associativity.lean",
+      "git_blob": "483f5e886c2e66b8c01dec5a268f2ebd9cfbc09f",
+      "sha256": "576bdcbd94d485949bea16a7ce92ced747407fa34da4c3bc0333391207cb56e8",
+      "bytes": 6703
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Basic",
+      "path": "ForMathlib/CatZeroCone/Basic.lean",
+      "git_blob": "6168d1d432995c6822e908258e92267314909235",
+      "sha256": "c25128b7f5629f86d8a7c1627e38a9b7dc7e5f13908405c6719d1a09d1576139",
+      "bytes": 11716
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.ConeEstimates",
+      "path": "ForMathlib/CatZeroCone/ConeEstimates.lean",
+      "git_blob": "7cf7c3b1a2c66ac5ad3576b04513d34c3e38a89a",
+      "sha256": "88b305a44d5edadb61e8546ce36bae0dd0e94c0171afc441ceb20bc9d199c90a",
+      "bytes": 2300
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Embedding",
+      "path": "ForMathlib/CatZeroCone/Embedding.lean",
+      "git_blob": "28f37480e8791360d89f84f557fd0641f46291be",
+      "sha256": "0285f5dbec3760c9dbb552b7628c66d7be13a4fd3f8d902fda2c8d3bdc2115ed",
+      "bytes": 5371
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.FiniteSum",
+      "path": "ForMathlib/CatZeroCone/FiniteSum.lean",
+      "git_blob": "f1d18111571fecf1ba2506c36dbd84b434ff627f",
+      "sha256": "0e23c229e2b2dcac9c99bfdbea961096c49d80bcdb73899eca601889f761f64e",
+      "bytes": 3033
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Flat",
+      "path": "ForMathlib/CatZeroCone/Flat.lean",
+      "git_blob": "8af6f19d8e758e11adc427b35eed7b9eced4dcbc",
+      "sha256": "ebc2757541fc471966292cdef582eec0351a68e22e292ef574c93ae46604b963",
+      "bytes": 3656
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Gradient",
+      "path": "ForMathlib/CatZeroCone/Gradient.lean",
+      "git_blob": "93b6be10ae33573087e52213b70c4fcd144e6e24",
+      "sha256": "8fcd44f6534de9cbcab8621994ff22169d4b7885fc58ce025ad7d3384645cb0f",
+      "bytes": 2498
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Opposite",
+      "path": "ForMathlib/CatZeroCone/Opposite.lean",
+      "git_blob": "ad3e510a86dd04012e1d838fe0e82cc7011cb360",
+      "sha256": "4ead508a77a95b0230ad16656b713213987664cb9ae6e4a9cdb13453aeb44876",
+      "bytes": 3882
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Projection",
+      "path": "ForMathlib/CatZeroCone/Projection.lean",
+      "git_blob": "b9f4660f532f4c9927be0c3491eba24db89185c7",
+      "sha256": "c27112d157992c810dbfdb6de39b5e11de9a591ee503d8d589cad81cc098e545",
+      "bytes": 2759
+    },
+    {
+      "module": "ForMathlib.CatZeroCone.Ultralimit",
+      "path": "ForMathlib/CatZeroCone/Ultralimit.lean",
+      "git_blob": "9b584a866092b99bfeb1b6fa916a455ccaf8d568",
+      "sha256": "b9d22a881559ee9e9a1cd8f318a5d6ea2e94be357090e4b10169c3434ea0adcb",
+      "bytes": 17308
+    },
+    {
+      "module": "ForMathlib.Combinatorics.CardBound",
+      "path": "ForMathlib/Combinatorics/CardBound.lean",
+      "git_blob": "fceb3c69a2ae868136264777e7bc587ca9ac844d",
+      "sha256": "b6a597d2aa08f4f562543c3c23569a1fcec2b381a80ed714338515a48078d1a9",
+      "bytes": 9792
+    },
+    {
+      "module": "ForMathlib.Combinatorics.Setoid",
+      "path": "ForMathlib/Combinatorics/Setoid.lean",
+      "git_blob": "98b7b3ffd0d0d3abb930e17f2f241dfcf4111c50",
+      "sha256": "ec298d2301bb446d46d18a75bd155c2212596c2ebb7611f025b13b841ef52468",
+      "bytes": 848
+    },
+    {
+      "module": "ForMathlib.CommutativeAlgebra.IntegralExtension.Conjugate",
+      "path": "ForMathlib/CommutativeAlgebra/IntegralExtension/Conjugate.lean",
+      "git_blob": "ae1257d9ff0268bc72fc27ec71f74cb2239aed70",
+      "sha256": "17db7d1b8e17310d77d7c99a0971984fad8be552977685336d07455fd8cd6f0d",
+      "bytes": 7115
+    },
+    {
+      "module": "ForMathlib.Compatibility.Declarations",
+      "path": "ForMathlib/Compatibility/Declarations.lean",
+      "git_blob": "74254ac867257c9fa03824390dd0155978293684",
+      "sha256": "9597ac03fb21bebcb359f84e66f05b6f7372de5fc30c1062a0c9e6c1c00f0318",
+      "bytes": 166134
+    },
+    {
+      "module": "ForMathlib.Compatibility.ShortNames",
+      "path": "ForMathlib/Compatibility/ShortNames.lean",
+      "git_blob": "64a9a940bc7656d027d82451b60f10a74d1c0d00",
+      "sha256": "3549d0a18826d7165ebf5fcd19aaedd193b23ff786369eda368ffcda3808fded",
+      "bytes": 275383
+    },
+    {
+      "module": "ForMathlib.Compatibility.Statements",
+      "path": "ForMathlib/Compatibility/Statements.lean",
+      "git_blob": "ad5024d7b17bf54fdd9cfaf76b71e5257a8d391f",
+      "sha256": "03d6261df3330f0886d7d510992cbf803557c43087fd1398788d879640e67c92",
+      "bytes": 57801
+    },
+    {
+      "module": "ForMathlib.Compatibility02.Aliases",
+      "path": "ForMathlib/Compatibility02/Aliases.lean",
+      "git_blob": "f0f5ac7fb5f57c1969ad77d2b866c6527e73e1c5",
+      "sha256": "2015e8457436b9367a4e6d754256c24244a6cdeaf8f0b2d1da5190efd695345c",
+      "bytes": 2957
+    },
+    {
+      "module": "ForMathlib.Compatibility02.Lemmas",
+      "path": "ForMathlib/Compatibility02/Lemmas.lean",
+      "git_blob": "f10c2509f24a9e5e80fccb5f3a97fa68a51a3a3f",
+      "sha256": "399d42a5a7bf4b36a024bc5ed790b90cd306767d265b67612024801ef0505681",
+      "bytes": 10321
+    },
+    {
+      "module": "ForMathlib.Compatibility02.ScopedAutomation",
+      "path": "ForMathlib/Compatibility02/ScopedAutomation.lean",
+      "git_blob": "1d512326b48be500f3f9a253950a8820c3f64108",
+      "sha256": "37a6dc80218c07c0ae93e7ff5f453708dbfc64e87619e59d7182d95a7e2b8baa",
+      "bytes": 4051
+    },
+    {
+      "module": "ForMathlib.Compatibility02.Zeta",
+      "path": "ForMathlib/Compatibility02/Zeta.lean",
+      "git_blob": "bc0774aba790fd0995473fe7280d0da6dfa51df6",
+      "sha256": "c1175cc68e4a0d1850d51cab77d0503e5f744f08075a6bd701d65b081bfabf35",
+      "bytes": 8816
+    },
+    {
+      "module": "ForMathlib.Entropy.Basic",
+      "path": "ForMathlib/Entropy/Basic.lean",
+      "git_blob": "d2abb038ec313b245e3d9eba285a383992f399c8",
+      "sha256": "cededeee99f0459c34e3191542f77f31e67bb1fae2b38bd35053fdfdb5ba53c2",
+      "bytes": 5272
+    },
+    {
+      "module": "ForMathlib.Entropy.Uniform",
+      "path": "ForMathlib/Entropy/Uniform.lean",
+      "git_blob": "7098a7acd17dca6f7dede3333afedb662bcb7290",
+      "sha256": "3e17619df3f1f8dd5d5bbf3d77f0a403b843003b01ded9206168353714ea5892",
+      "bytes": 6454
+    },
+    {
+      "module": "ForMathlib.Field.Adjoin",
+      "path": "ForMathlib/Field/Adjoin.lean",
+      "git_blob": "79a943d8b497ef3c74cecc5482c64a685a525a39",
+      "sha256": "2d1fb443c0b9f5b975ff88026bb2cc9fc4342234e7c3ce54d6e81be7c59ed918",
+      "bytes": 14467
+    },
+    {
+      "module": "ForMathlib.Field.Automorphism.Galois",
+      "path": "ForMathlib/Field/Automorphism/Galois.lean",
+      "git_blob": "0874624a1e063f51203fc7e314c61e9b381aa23f",
+      "sha256": "e5d22b27022dbc03122f5a5b449ad73a048a690eab16eb1546c298a8ef7e039c",
+      "bytes": 6621
+    },
+    {
+      "module": "ForMathlib.Field.PrimeFieldClosure",
+      "path": "ForMathlib/Field/PrimeFieldClosure.lean",
+      "git_blob": "5bcfc70faf7a872b6724b498909823581ccc0266",
+      "sha256": "6d830e3f9ee59a171f69ff8ca4532e249f2df101da23a8df3ff33af4d19f6337",
+      "bytes": 1259
+    },
+    {
+      "module": "ForMathlib.LinearAlgebra.Denominator.FractionField",
+      "path": "ForMathlib/LinearAlgebra/Denominator/FractionField.lean",
+      "git_blob": "1fcebc4463e340bdf4adfa56b91d0e09a94e3bb2",
+      "sha256": "e8cd503dc73ad1fd8b286625c5870e546462eef988cc67eb78ced05ae01114f6",
+      "bytes": 1188
+    },
+    {
+      "module": "ForMathlib.LinearAlgebra.Determinant.Bounds",
+      "path": "ForMathlib/LinearAlgebra/Determinant/Bounds.lean",
+      "git_blob": "2b6fea81b29fcfebf2f77047ced06575d62e5e7e",
+      "sha256": "99092f0d9fffbfd5e76fc05334e68cad5163aaf7735065c54453d1d81ae61265",
+      "bytes": 5846
+    },
+    {
+      "module": "ForMathlib.LinearAlgebra.Determinant.Pivoting",
+      "path": "ForMathlib/LinearAlgebra/Determinant/Pivoting.lean",
+      "git_blob": "a9a59c259bb607808fc6322e2e7a76742673bc05",
+      "sha256": "bc81789ade1e66a598f020526004d6e6122921b8638b927ec8154846311e455e",
+      "bytes": 3033
+    },
+    {
+      "module": "ForMathlib.LinearAlgebra.MatrixOnTuples",
+      "path": "ForMathlib/LinearAlgebra/MatrixOnTuples.lean",
+      "git_blob": "d1ab15d1bef85e2cf9c5b3ef98d348f86205ac91",
+      "sha256": "7a443542471340db18e2e83cb1eb782209179621331cf5f0b514b74653e5fdf4",
+      "bytes": 4218
+    },
+    {
+      "module": "ForMathlib.MatrixLemmas",
+      "path": "ForMathlib/MatrixLemmas.lean",
+      "git_blob": "132f8bf575b9e3a0416bef4fa8c1c3a0d75666d6",
+      "sha256": "35a4109c5ebbcdbd4ca85f50676c5524e5dfbf534bebf240495bf9b8bbfdb68b",
+      "bytes": 786
+    },
+    {
+      "module": "ForMathlib.Polynomial.Homogeneous.Basic",
+      "path": "ForMathlib/Polynomial/Homogeneous/Basic.lean",
+      "git_blob": "650d1daf83b5f989032080886bdb3461f238a979",
+      "sha256": "1e8e9968570ff920dd464793bb25de85890bae1bbee58d9a0b67d473ba636873",
+      "bytes": 6784
+    },
+    {
+      "module": "ForMathlib.Polynomial.Homogeneous.Direction",
+      "path": "ForMathlib/Polynomial/Homogeneous/Direction.lean",
+      "git_blob": "0d64921103adf6cf3f9613e58b4122c368746644",
+      "sha256": "7c16336a5d9a332b7345a6b3939bd51dfb5630ae4b53a8d2de8f70071a122f74",
+      "bytes": 8035
+    },
+    {
+      "module": "ForMathlib.Polynomial.Homogeneous.Homogenize",
+      "path": "ForMathlib/Polynomial/Homogeneous/Homogenize.lean",
+      "git_blob": "87c1b8d10442ce8bb3ed386dfacc059d2143edff",
+      "sha256": "3b3e311a6ebfa5377df04f1f289748377f8f2c7d0df39e2b7df24b477b74ca85",
+      "bytes": 6780
+    },
+    {
+      "module": "ForMathlib.Polynomial.Multivariate.TotalDegree",
+      "path": "ForMathlib/Polynomial/Multivariate/TotalDegree.lean",
+      "git_blob": "cdbc95fd3621662581fff46ebdf97271b2b50d0c",
+      "sha256": "7337c8b74e7fa336ae84dc2fe1ece33d8fb8fd7ea9d119a919f60ca92447eb7c",
+      "bytes": 3237
+    },
+    {
+      "module": "ForMathlib.Polynomial.ProjectiveLine.Expansion",
+      "path": "ForMathlib/Polynomial/ProjectiveLine/Expansion.lean",
+      "git_blob": "f21207b3de206df3ae7f999560d0e232cb95e90d",
+      "sha256": "8e7d7530dfc13e4fc35053dce2ce1b52e98b9d4cbc61463cb1b03f46f066583d",
+      "bytes": 8592
+    },
+    {
+      "module": "ForMathlib.Polynomial.ProjectiveLine.JetFamily",
+      "path": "ForMathlib/Polynomial/ProjectiveLine/JetFamily.lean",
+      "git_blob": "4187062cbdc801ab63a1210ea2e562f50b2088c3",
+      "sha256": "0d459dcb88c63dadba8e481985203a61b41e1c19f793e1793c78a83c7569e870",
+      "bytes": 6334
+    },
+    {
+      "module": "ForMathlib.Polynomial.ProjectiveLine.JetMatrix",
+      "path": "ForMathlib/Polynomial/ProjectiveLine/JetMatrix.lean",
+      "git_blob": "16553c950dfe2996917cf3395a2a3554981fea84",
+      "sha256": "b3315e4a6952a2ab0cbc4d529731f71c952ed5385a7805731e422c147d607aad",
+      "bytes": 14111
+    },
+    {
+      "module": "ForMathlib.Polynomial.ProjectiveLine.PrimeFieldPoint",
+      "path": "ForMathlib/Polynomial/ProjectiveLine/PrimeFieldPoint.lean",
+      "git_blob": "8b743b42d38424bb745e0aecfa6cd92800a3ccb5",
+      "sha256": "fefd0cdb9aa30fba2eacdb28d2b54a722ef6ca44d04138317dfaad46ba618b5a",
+      "bytes": 626
+    },
+    {
+      "module": "ForMathlib.Polynomial.ProjectiveLine.RationalMap",
+      "path": "ForMathlib/Polynomial/ProjectiveLine/RationalMap.lean",
+      "git_blob": "0855d2b2e01ac6f42bb3f099090b2187be3f4639",
+      "sha256": "eaf970dd1f746ad3657eb221a442c24c4cc0e0f48b4f7e402e201c53d9920035",
+      "bytes": 8662
+    },
+    {
+      "module": "ForMathlib.Probability.Balanced",
+      "path": "ForMathlib/Probability/Balanced.lean",
+      "git_blob": "645ea9d2c52714aee6c71724181c0743d7b3d743",
+      "sha256": "f76c100eda1e214e2846cbbb0a3a5747e600577ea8c383d29826a8319e52c9e4",
+      "bytes": 3960
+    },
+    {
+      "module": "ForMathlib.Probability.FibreResampling",
+      "path": "ForMathlib/Probability/FibreResampling.lean",
+      "git_blob": "e636a9f84d9cc3124dd8ee1e22e5a251dd94f48e",
+      "sha256": "8faedf2eb189737c0dfb7bbf2f7954c89dde33c4393cb2cd77fa63c51daf3eb1",
+      "bytes": 3841
+    },
+    {
+      "module": "ForMathlib.Probability.Independent",
+      "path": "ForMathlib/Probability/Independent.lean",
+      "git_blob": "b32124e18f1a302aeda139cbafdea0327a6b066e",
+      "sha256": "ba15176fc40cba38dfd15f4a404597fe2a4cedef5d6481a8a7b71b0eb19804e1",
+      "bytes": 14438
+    },
+    {
+      "module": "ForMathlib.Probability.SampleSpace",
+      "path": "ForMathlib/Probability/SampleSpace.lean",
+      "git_blob": "f2d45b9579eb31d25fcd07c16221d5d8d5332dd4",
+      "sha256": "1cbbbb8da9a30c5903d397dc9ffd6ca082ea09010ffddcb41b4e10a7f24fd7d9",
+      "bytes": 9038
+    },
+    {
+      "module": "ForMathlib.Probability.Shear",
+      "path": "ForMathlib/Probability/Shear.lean",
+      "git_blob": "f4ffccb2777d4f89c6baf11b3509cf53b15e0e78",
+      "sha256": "bce91a85012d8aed6021bfd88ebdbee812b712826dea2c2069fcea9ac74505c3",
+      "bytes": 829
+    },
+    {
+      "module": "ForMathlib.Probability.SitePartition",
+      "path": "ForMathlib/Probability/SitePartition.lean",
+      "git_blob": "b5138c94a3ae758b9832ee8cf8ad5be3e86c0fec",
+      "sha256": "ce167f210142655dc4bcee556513b27d7455a70e3cb5449b669cdc6a7a0e96f8",
+      "bytes": 2144
+    },
+    {
+      "module": "ForMathlib.Probability.Uniform",
+      "path": "ForMathlib/Probability/Uniform.lean",
+      "git_blob": "62dd511e204f3695d73c8a00f3614adced6aec59",
+      "sha256": "6a00b3584aa124ed7a50d90f1daaffac1512e63d42274f2277c1fd81552035fc",
+      "bytes": 7179
+    },
+    {
+      "module": "ForMathlib.SumInjOnLemmas",
+      "path": "ForMathlib/SumInjOnLemmas.lean",
+      "git_blob": "ad09fea30035ad88645c2963e4fe6ea0bc03539a",
+      "sha256": "b4e2b264193dcf752a9c2e5d3d08440b3337da4ab9edde42601d909ecd3fe001",
+      "bytes": 1056
+    },
+    {
+      "module": "ForMathlib.Topology.Ultralimit",
+      "path": "ForMathlib/Topology/Ultralimit.lean",
+      "git_blob": "dacf708eeab70f64f068ceb8156c038adeec95ad",
+      "sha256": "ebe7667eae12054bb9b32198263205c7b3f7445d61ca59d5628e7e51e78004d1",
+      "bytes": 488
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.Basic",
+      "path": "ForMathlib/ValuedLattice/Basic.lean",
+      "git_blob": "06c2cadb71391f07ea3d3c00f8f73f52c2b313ab",
+      "sha256": "d0b0d2f2f6831f982c662767e2d6b5cbde5a067fa991aa3c5efbe7f6f7a9f904",
+      "bytes": 18106
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.Closure",
+      "path": "ForMathlib/ValuedLattice/Closure.lean",
+      "git_blob": "c082bc4277846d2b9dc8764691fa2127c6fbb354",
+      "sha256": "a81ae5765aaf53f75170d014084a6e900c9f384e08c6385877497b5b9977def6",
+      "bytes": 2722
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Action",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Action.lean",
+      "git_blob": "54bf32ddb5ec63169876cc17e359f17678680170",
+      "sha256": "916d2e3ae657b489dd408f1eaa414c6e8a10c87575ea74712f4b0e9b36a84ac5",
+      "bytes": 1540
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Basic",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Basic.lean",
+      "git_blob": "e17fe61d4d55fa49fc3d4a896f5937d86e05587b",
+      "sha256": "83085d4072a218d8aba68534110f011f928773b9cf4e9f7c9978d0201d285564",
+      "bytes": 25240
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Inner",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Inner.lean",
+      "git_blob": "e2a54f6298d43dcd1c4b99c4a8de85dbfc10bfd3",
+      "sha256": "3cfe825977d3284bf8339bfb54a30825f97a9958ce4bb1076e706ee810a7229d",
+      "bytes": 5110
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.IntegerJumps",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/IntegerJumps.lean",
+      "git_blob": "96be9d9db8887ce782b2fc3c1cd568ed4aac5c33",
+      "sha256": "1c89c847164071b5f8b416126fe16a67c1e70eacd698c97d2f242279165a982f",
+      "bytes": 12071
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.LimitMap",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/LimitMap.lean",
+      "git_blob": "f1a89b8281cdf38e24ca8474af3bee8aa08497f8",
+      "sha256": "332d656a29fa6c62227df9ea1df8d7521427e7dce9a3dfe7a783ea91cdd35a7f",
+      "bytes": 1729
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Lovasz",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Lovasz.lean",
+      "git_blob": "c94a469e5ce67740215b3e3200b65f2f85e128d9",
+      "sha256": "cb31bd61d507b200a07f6857276d32508f0b0a84a998afefb3422ff061880e7c",
+      "bytes": 7215
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Map",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Map.lean",
+      "git_blob": "bd78c14319013133b94fe66577c91bd64226acc5",
+      "sha256": "028a9cc50c750d8440eddf5c4a7d7db268b1467f8eafa4febf3e78e41d28a36e",
+      "bytes": 4168
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Metric",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Metric.lean",
+      "git_blob": "8ffdf9695f69c421797dda5f123eee4720abb36a",
+      "sha256": "ea3c413667dbf2562d55d4ad27be89a9bcff606c29eddffcaace7b86954b7b54",
+      "bytes": 20135
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Rescale",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Rescale.lean",
+      "git_blob": "bdf7204885e31be892d0f9487dd358e8ab018bcb",
+      "sha256": "d4904070ba81445f6c4a9d3e38ab59e0882c7fc7b7eaf6296f25a94c54ae7816",
+      "bytes": 2124
+    },
+    {
+      "module": "ForMathlib.ValuedLattice.RealFiltration.Sum",
+      "path": "ForMathlib/ValuedLattice/RealFiltration/Sum.lean",
+      "git_blob": "c86445ce370ecb46c441441b4e038a6bf7240b3a",
+      "sha256": "2129956025b624760945fdc117254cf636cefb7ecef4e485b4b18c3166912565",
+      "bytes": 10044
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Filtration.BusemannPairing",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Filtration/BusemannPairing.lean",
+      "git_blob": "ed46f83c44f4575e9bc2dc952a70c2c66a285ebd",
+      "sha256": "c85f585c852f40e4d84b7315f2317c490b4b287b2c8bd95962a0c020789e6a9a",
+      "bytes": 10614
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Filtration.LatticePairing",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Filtration/LatticePairing.lean",
+      "git_blob": "f6b37fdf66abef7f734d07a602da9a68a445bafb",
+      "sha256": "2de89b88898154f8069415ff2c237098f6fe69ca2e76f916d99e095764aa7047",
+      "bytes": 6207
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Filtration.Split",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Filtration/Split.lean",
+      "git_blob": "b05877af837b1baa96ecea60d325099519cfef37",
+      "sha256": "4a47410868d872994af4e1cbc4e00ba22a15fd65fdc1ecb56cf06a46b1495ecd",
+      "bytes": 6164
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Completion",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Completion.lean",
+      "git_blob": "89e0aa59f4826b53d90e05a5e13ce507b4d47f7f",
+      "sha256": "42af776452c75cfabaf9bdbd5b60dab39b00163c4c1d93de566cf12b949196dd",
+      "bytes": 9019
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Continuity",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Continuity.lean",
+      "git_blob": "0f0d354f6dfd951e31470d10b3c871db9bb1a440",
+      "sha256": "f2971c00caf075a535df3ef285ebcb949ecd6fac84b63e99548d4c185e439cb1",
+      "bytes": 3707
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Definable",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Definable.lean",
+      "git_blob": "1664db6fad223f25e0290c66971b740b48cc8245",
+      "sha256": "f3707031b624e27730f4f33561e98894484072305de0a3fd1b06062c823dad5f",
+      "bytes": 7294
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Defs",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Defs.lean",
+      "git_blob": "531e399b56c596df4cd545ace032b743aa37a5a6",
+      "sha256": "a283539a7e794b908f77a635a0002184ea3e8de5196def11434ba1f79dc7493e",
+      "bytes": 5586
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Dimension",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Dimension.lean",
+      "git_blob": "8eae2462a1a8bb75334a22043c9c8da9fe80aff6",
+      "sha256": "b178742ac4cc7b3d996332b8fce84ba5b9242ec76352395da38aa9a9402e37b8",
+      "bytes": 7345
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Filtration.lean",
+      "git_blob": "4a8663fdbec2e8f5343f63f9b25dea890038c9e6",
+      "sha256": "fe21a4f65b15baf5802a4a82233167cffce2a5173af293d43d7c4790697e46c8",
+      "bytes": 4766
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.FiltrationMean",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/FiltrationMean.lean",
+      "git_blob": "85cd54de2eaf7873ed5eda36419bda97c542c842",
+      "sha256": "1964a4ed165a8da6e92ea55a402fb0b228896c38293723ed081c330d0cea414f",
+      "bytes": 1687
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.GeneratedHom",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/GeneratedHom.lean",
+      "git_blob": "fb7a1f8cab8e8e707c98317a3d5b0f96ae4bba5d",
+      "sha256": "1579c60d58c21563663c188f06509c904e208fae382575d2c030fcd659239e3f",
+      "bytes": 4352
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Hom",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Hom.lean",
+      "git_blob": "58d77d0a00095979f92fe2044294af6cf322358c",
+      "sha256": "fdc9b2676d2d4ac3ab35799006cc36aa9b6d2910c8441b8f98ba471a6ccf9f68",
+      "bytes": 5917
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Operations",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Operations.lean",
+      "git_blob": "f96d0179453e72ce0b5f5f7bdf173a34f2ffe1e6",
+      "sha256": "a837a98f621f51a71625303a17603648ea02c8cb2bf4a40b536693d17acae659",
+      "bytes": 11524
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Points",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Points.lean",
+      "git_blob": "1291987eff50cfb5f8b657e1cb05df7ce3ff11a1",
+      "sha256": "1c51ec259c1d2c40c9b68e57ccc31e88c2ca149ca29dfb7283be2269534b771e",
+      "bytes": 11196
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Premodule",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Premodule.lean",
+      "git_blob": "758ef7e10c9167a0d10ac43a318d47c8ecbbdd43",
+      "sha256": "951680c8b72a7bd7392cbf4fb78eca197fd858d9f09cfb501785d25e5b74ba1d",
+      "bytes": 6620
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Products",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Products.lean",
+      "git_blob": "580253428ddd433339bd6962956c530b9e6a0fcd",
+      "sha256": "bf7d4851533c74f4ea0827d811378c7a9ec4a8ef7287aa9337bf1e819af598d3",
+      "bytes": 4900
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.RankModule.Subquotient",
+      "path": "GaussianModel/AbcAndZeta/Foundations/RankModule/Subquotient.lean",
+      "git_blob": "24be48378fa2624794cc400e5fd9f548dce070d3",
+      "sha256": "8d60c0864845bfbdc6a19fa0774367350d1d10b6c584d3b16a96964137c3e619",
+      "bytes": 5870
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.BundleFiltration",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/BundleFiltration.lean",
+      "git_blob": "0cf52366137fb1bdb8d212f1677c20f8646ca1f0",
+      "sha256": "a38ee974e87a88b3369aa2b334aeb20540d55d6ade64b3b78e8918a150fc935b",
+      "bytes": 5269
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.HarderNarasimhan",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/HarderNarasimhan.lean",
+      "git_blob": "0cd6250890769d805b4e725279f7692e0e6f9846",
+      "sha256": "0e90962c320ae34e16b105e43332d383d3cdad4efedf1d78bcd3e2d4313ef684",
+      "bytes": 12769
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.LocalDegree",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/LocalDegree.lean",
+      "git_blob": "e8c8478a144f0195a3da5ff1c1087aa0201d594f",
+      "sha256": "e371e2c4c1eeae7c680776dfad547bbc7800eaff093d314ebe2b123b976e9dd2",
+      "bytes": 12601
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.Parabolic",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/Parabolic.lean",
+      "git_blob": "9b9e41d2526395e8cfa22c4fa4e72dd0ae441e9b",
+      "sha256": "963171d5f8e320807b9863b83b43c6d0a31ef2b159830c5dc54e872af29e17c6",
+      "bytes": 6285
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.RiemannRoch",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/RiemannRoch.lean",
+      "git_blob": "38f3a0fdfde121e2233e8efb67bf709e8ac559c2",
+      "sha256": "7365d07f4a772f4ec78a2dc128628c03f6b2c454d922c76eee7a3be06cc149c0",
+      "bytes": 8293
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.Saturated",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/Saturated.lean",
+      "git_blob": "3bbe847d7dd45168d10391c634c88c090acf6d99",
+      "sha256": "56696045dd2776fa97e1c0b8c99b5472a0c4ca9babdf22b57afbef8354d249ab",
+      "bytes": 5420
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.Subbundle",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/Subbundle.lean",
+      "git_blob": "788c63bcb26e111e13cdb22e7ed2d19b7baa6894",
+      "sha256": "678b7bba5e7c402e01925d8a131dc35a041da30e29a7ab80e577b234e540a46f",
+      "bytes": 18650
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Foundations.Sections.WeightedFlag",
+      "path": "GaussianModel/AbcAndZeta/Foundations/Sections/WeightedFlag.lean",
+      "git_blob": "4067574d66eab3c36ebdaab256aec10176745993",
+      "sha256": "001096c088df3dfd1e0b3481e66d0033984e2010b0da27f24302649746cba486",
+      "bytes": 5787
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Basic",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Model/Basic.lean",
+      "git_blob": "3aa46e5401d4003d50cea037fadcdf366cebcd19",
+      "sha256": "1f25dbaddb55c16dd4e11b6045d449b67e800dfbb8bcb44b2acb4cf2bb3131c0",
+      "bytes": 2284
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Model.ConditionalProjection",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Model/ConditionalProjection.lean",
+      "git_blob": "a6a220af5bf4d88e88acd674969b371285386e5b",
+      "sha256": "54869cff9c63d0ddec24b5d04fb91213e21bd3a67f28b44bce46bfb430fba429",
+      "bytes": 13354
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Laws",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Model/Laws.lean",
+      "git_blob": "36a689138072ecd1c4658fe24947ada9bd34d1e5",
+      "sha256": "99af782ec4daa4aa5d89224bcd6c1f6257f66d050b10a046d8fc3b28a3e0c5a0",
+      "bytes": 4431
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Rotation",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Model/Rotation.lean",
+      "git_blob": "ee0dc24dad98eb20b94e010351ac336516ba8dca",
+      "sha256": "af7e5a53b89aa4a9578f2d5be4d1e0aadab93a78dea7818cd5b25d03161f6c4d",
+      "bytes": 3267
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Basic",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Profile/Basic.lean",
+      "git_blob": "6fd36086ad737a2ab9439cebdb9b809602337624",
+      "sha256": "35dfb9c6a4a420ba11ba42e996facce7b10a67e4151d92e349519b0bf65344fe",
+      "bytes": 6038
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Copies",
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Profile/Copies.lean",
+      "git_blob": "dd262ae5a68022eb8f1e9ea2165548e60024d1a2",
+      "sha256": "57dadbc35924c303d05dfdcb3bdf732ec06e5af04d6fd120debd60369a6cd77e",
+      "bytes": 16517
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Arc.ResidueReduction",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Arc/ResidueReduction.lean",
+      "git_blob": "6f46ffb71854c58baa35f163c27878aba59b6ea7",
+      "sha256": "49493c25819cb3b1e740082c9cae19dfc6e65d55eb1503746f950fe61dbc5194",
+      "bytes": 1282
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.EntropyConeModuloPrime",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/CenteredPoint/EntropyConeModuloPrime.lean",
+      "git_blob": "138bc7c16f77b4d61a76f94c623b50d903c5ceb6",
+      "sha256": "b631c9e4d3eb174e50d5bb4d1b02e9835c1b1a430f39f52ec7278ac08eda103e",
+      "bytes": 6470
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.HarderNarasimhanFibres",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/CenteredPoint/HarderNarasimhanFibres.lean",
+      "git_blob": "e73db34d19a2133e38e76792c33534ae8328aa2e",
+      "sha256": "8d3921c38dca20e514fb872c62e932ca23da7d77f405cb0051711c8901527f65",
+      "bytes": 4920
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.SelfSimilar",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/CenteredPoint/SelfSimilar.lean",
+      "git_blob": "bae7de7aa712a285349f00823997ff719e327662",
+      "sha256": "294eff5cf36d6ebb0ce88d88c912ef0c4e0e6e1d092ae1f920fcb87e630d1739",
+      "bytes": 14635
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.DigitProfile.Basic",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/DigitProfile/Basic.lean",
+      "git_blob": "bd39571307b6cc8a387621e9c9d548a7f3616e3e",
+      "sha256": "6b89976d700723ce572eab492b7dc1b3c6dad8cf7c5337f6899d0f0202e4bb77",
+      "bytes": 4594
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Basic",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Basic.lean",
+      "git_blob": "26d98493819e8d5f3cf0d0ed168e299b3c8cbfae",
+      "sha256": "6a2c81c717b3fade7e66be6983125b79dbb225972b9e6ebac755b4bddf60e1d3",
+      "bytes": 22281
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.CoordinateSums",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/CoordinateSums.lean",
+      "git_blob": "73fa2576c8a39b0ebab5d950421697f2fe2fa112",
+      "sha256": "17a0345cfbbf426dd3e4340658b53fae12f49138fd4afec3de7c0a104e86139d",
+      "bytes": 3889
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Entropy",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Entropy.lean",
+      "git_blob": "d0cd385a14d1760d0054cf5f6dcf6ae9c6a2974f",
+      "sha256": "5cafdcbecd22f3fb12c4f03870ca5d2cb383dd30a1078aab8a9cc232474fd4ba",
+      "bytes": 12101
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.EntropyCone",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/EntropyCone.lean",
+      "git_blob": "a2805c247eee9c59f41f9df2c95f49dfeaed665e",
+      "sha256": "abf5dcfcb8c231103ff240054c8d8a41e9ee9b51f470166e8f3ca660aa3dbe6b",
+      "bytes": 6739
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Indicator",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Indicator.lean",
+      "git_blob": "420ad914aa897fbc2e759a737ed71731d25f896c",
+      "sha256": "9605e3381214dc014f2b6408011fe4394e1aef6e5c131c36c2be02a33cb00d5f",
+      "bytes": 12124
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.InformationPoint",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/InformationPoint.lean",
+      "git_blob": "282481896f7970ce6656c6d7ee5139223d476ec9",
+      "sha256": "d6f0e638d7c834593f90ca2922fc45adea2962bcbe03d858b06734f07c96057f",
+      "bytes": 10749
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Lattice",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Lattice.lean",
+      "git_blob": "88489f78d6570dcefb01f9358bd12d86cc5fcc73",
+      "sha256": "5980869834c5ec6e6e50d7cdb10064d5f7a993c58822ad35f997b16eaea71bcb",
+      "bytes": 14890
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.OppositeInformationPoint",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/OppositeInformationPoint.lean",
+      "git_blob": "e5a66f4562f44f69f9800c8f1654b846e2bd0c4f",
+      "sha256": "a1a612c386390b6fb3c8915b0bed4c4dbbdd30f822a229a0d6e45818674b1ea6",
+      "bytes": 5354
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Order",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Order.lean",
+      "git_blob": "1c390479707e52b785591f98a01e8af7d0028522",
+      "sha256": "bb8f9e7d5c9de88d2e8d90542424f90739abb8d1455be1684f813e612bf483c5",
+      "bytes": 13418
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.Steps",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/Steps.lean",
+      "git_blob": "eb088d3e29ce007d9a460fdd5762915a305dd9c5",
+      "sha256": "a66710b2a1ccbc52c974b6f5713246eec485c328dfe7e4969843825a07a5f524",
+      "bytes": 12350
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Family.SubtractInformation",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Family/SubtractInformation.lean",
+      "git_blob": "c0b34a28aae45a7e4416d01b85a9f086e3c71b61",
+      "sha256": "73cc722631e9195eada30af020c0f2af35e20453114b494f46fa47fc6866c5c4",
+      "bytes": 7146
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.Degree",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/Degree.lean",
+      "git_blob": "380c29657216666fa0a8ccba32107ed56e02739b",
+      "sha256": "ee2b1ae4a6a1ee8dd1c894df7e324249162f44d1753916d013f967b28339076c",
+      "bytes": 3359
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Defs",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/HarderNarasimhan/Defs.lean",
+      "git_blob": "a260904de34df61c11b39ad05e2f9fa3924662a0",
+      "sha256": "b39e88ab390ed4bdf553b257fec69408215fbf5e312b10ac04c913a5e64b77a7",
+      "bytes": 23219
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Frobenius",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/HarderNarasimhan/Frobenius.lean",
+      "git_blob": "10905c9205e9a541bb8a7b30d63c665ff52bdd54",
+      "sha256": "bb71d8081a499b68e3134bf240c9af593ec4d55014c3c3936a84f135073e7ab5",
+      "bytes": 13757
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.FullContact",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/HarderNarasimhan/FullContact.lean",
+      "git_blob": "91a6a9c38ffed18e81c1a6dc0992977bce99f9aa",
+      "sha256": "79cedd541bd364079b49f211081a7e730684ff90a09e42a14de1f3f4fa3fdf97",
+      "bytes": 7816
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.MaximalNorm",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/HarderNarasimhan/MaximalNorm.lean",
+      "git_blob": "c603e9bcb818e85c049362d60fddc37fc52ecbff",
+      "sha256": "019b664b1001c41d83514f2fc093cf460cf95e7d8afea87beb52397a0514d96a",
+      "bytes": 2850
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LimitBundleFiltration",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/LimitBundleFiltration.lean",
+      "git_blob": "4138ffda8aa408ca974114d309e69268c17ecb89",
+      "sha256": "9b4d72a7f0e2c771d9503ce2358dfc895651e766e2406a62217fc243d5c6ece7",
+      "bytes": 5968
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LocalParabolicDegree",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/LocalParabolicDegree.lean",
+      "git_blob": "e8e68f8790df704dfe59f82d59e2a1d8e8e27261",
+      "sha256": "31e1805b9f894b2bd4c202e534dae6a5f74e5e67e017903931199132f062e7e8",
+      "bytes": 7456
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.ParabolicDegree",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/ParabolicBundle/ParabolicDegree.lean",
+      "git_blob": "bce37e5382d80dcab58d88002f1e1da89a09486a",
+      "sha256": "659b0ae8b01328a8401ef8ac9c9902ac95ecba58c6d2caaf5b3867fb96fd5673",
+      "bytes": 5561
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Inequality",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Plane/Inequality.lean",
+      "git_blob": "84ab87b0f11530c25742a85271f6125d9b4d5132",
+      "sha256": "98d284209919e26cb78b3526d576c0d696932bd1abc4c5859e557ea7104e3885",
+      "bytes": 27164
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Polynomials",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Plane/Polynomials.lean",
+      "git_blob": "459adf791923ace8f24c447ad8ecf2e07e95e389",
+      "sha256": "bd88b6ab852a21c2dda42f833b9586560f1c32f0e8aacb6dd68c6f38fb06bb56",
+      "bytes": 8707
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Superadditivity",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Plane/Superadditivity.lean",
+      "git_blob": "bdb2494af8f5b70c4e66e9b56609ea929accdab3",
+      "sha256": "31e26c1f8504f0f8134acacb0476830d54e13ebe61fc0628170b5278e48c6aa6",
+      "bytes": 13505
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.Basic",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Saturation/Basic.lean",
+      "git_blob": "97c3de373b0bea30b3dd1139ceae630527357c19",
+      "sha256": "c1f1631fb43d109facf26a34d8c0af509e852e0f6d9c7b4fd71b731cb699213c",
+      "bytes": 13845
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.LeastSaturatingFamily",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Saturation/LeastSaturatingFamily.lean",
+      "git_blob": "2404da07f3f301926fcd32e868eac3c97c693ed0",
+      "sha256": "700bc54a56bf889254cfa5d06088b11073cd862c58317f422f5e9153926dc7c2",
+      "bytes": 5622
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.PencilFibre",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/Saturation/PencilFibre.lean",
+      "git_blob": "1faf3d9eb7db59eccf791078b3aa7ce7ce610cc8",
+      "sha256": "f81fcc9c5f50cf1fe86f7bac91f89fd1aa70e4dbdad111ca021feba02d3ffa86",
+      "bytes": 6028
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Defs",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/SpectralMeasure/Defs.lean",
+      "git_blob": "49d58c3d21c6d2909042a325a136fc1f902fadca",
+      "sha256": "842cacb5508f6ea571c87748b4274daa251aeb08d759bed84a5f4e49b04f7ecb",
+      "bytes": 9468
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Laws",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/SpectralMeasure/Laws.lean",
+      "git_blob": "35ac43872d133680ea1ea648c95c20cb278abdc0",
+      "sha256": "0e16514d0cdd055aed1893d708d11ee49a5ef0036ce23fdbbbe91703a50ae6fc",
+      "bytes": 8234
+    },
+    {
+      "module": "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Vector",
+      "path": "GaussianModel/AbcAndZeta/ModuloPrime/SpectralMeasure/Vector.lean",
+      "git_blob": "11bc5bed1def625992f2b119e301bfa415314d3a",
+      "sha256": "016f7e68e01afc186d0ee474a43f567fd403811ebd2dd18033803e6001b5458a",
+      "bytes": 6344
+    }
+  ]
+}

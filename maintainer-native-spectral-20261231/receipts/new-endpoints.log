@@ -1,0 +1,9 @@
+ModP.SpectralMeasure.restrict_part_truncated {K : Type} [Field K] {W : GaussianModel K} {p : ℕ} [Fact (Nat.Prime p)]
+  [W.IsModP p] (S : ModP.SpectralMeasure W p) {j k n : ℕ} (le : j + k ≤ n) (U : { U // MeasurableSet U }) :
+  ((S.part n) U ⊓ ModP.Indicator.torsion W.M.Filtration p n (j + k)).restrict (nsmulAddMonoidHom (p ^ j)) =
+    (S.part n) U ⊓ ModP.Indicator.torsion W.M.Filtration p n k
+ModP.SpectralMeasure.val_digitPart_any {K : Type} [Field K] {W : GaussianModel K} {p : ℕ} [Fact (Nat.Prime p)]
+  [W.IsModP p] (S : ModP.SpectralMeasure W p) (n : ℕ) (U : ℕ → { U // MeasurableSet U }) :
+  val (S.digitPart n U) = ∑ i ∈ Finset.range n, S.measure.real ↑(Nightfall.IntegralSpectral.prefixMeet U i)
+'ModP.SpectralMeasure.restrict_part_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.SpectralMeasure.val_digitPart_any' depends on axioms: [propext, Classical.choice, Quot.sound]

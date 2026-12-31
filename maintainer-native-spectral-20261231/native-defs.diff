@@ -1,0 +1,104 @@
+--- a/GaussianModel/AbcAndZeta/ModuloPrime/SpectralMeasure/Defs.lean
++++ b/GaussianModel/AbcAndZeta/ModuloPrime/SpectralMeasure/Defs.lean
+@@ -2,6 +2,7 @@
+ import GaussianModel.AbcAndZeta.ModuloPrime.Family.Steps
+ import GaussianModel.AbcAndZeta.ModuloPrime.Saturation.LeastSaturatingFamily
+ import GaussianModel.AbcAndZeta.ModuloPrime.Arc.ResidueReduction
++import Nightfall.NativeMetricConsumer
+ later_mathlib
+ 
+ open Function Topology Discrete CatZeroCone EuclideanCone MetricLattice CompleteMetricLattice
+@@ -86,25 +87,36 @@
+ 
+ theorem part_inf_torsion (le : k ≤ n) (U) :
+     S.part n U ⊓ .torsion _ p n k = (S.part k U).restrict (reductionHom le) := by
+-  have disjoint : Disjoint ((S.part k Uᶜ).restrict (reductionHom le)) (S.part n U) :=
+-    (disjoint_compl_left.map (S.part n)).mono_left (S.restrict_part_le _ Uᶜ)
+-  rw [torsion_eq_restrict le, ← map_top (S.part k), ← sup_compl_eq_top (x := U), map_sup,
+-    restrict_sup, inf_comm, sup_inf_assoc_of_le _ (S.restrict_part_le _ U), disjoint.eq_bot,
+-    sup_bot_eq]
++  rw [torsion_eq_restrict le]
++  exact Nightfall.IntegralSpectral.spectral_kernel_hom (S.part k) (S.part n)
++    (fun e => e.restrict (reductionHom le)) (fun _ _ => restrict_sup)
++    (S.restrict_part_le (reductionHom le)) U
+ 
+ theorem val_part_inf_torsion (le : k ≤ n) (U) :
+     val (S.part n U ⊓ .torsion _ p n k) = k * ℓ U := by
+   rw [S.part_inf_torsion le, val_restrict (isBalanced_reduction le), S.val_part]
+ 
++/-- New full truncation transport, including the original j+k=n case. -/
++theorem restrict_part_truncated (le : j + k ≤ n) (U : {U : Set ℝ // MeasurableSet U}) :
++    (S.part n U ⊓ .torsion _ p n (j+k)).restrict (P j) = S.part n U ⊓ .torsion _ p n k := by
++  let r (i : ℕ) (e : Indicator W.M.Filtration (ZMod (p ^ n))) := e.restrict (P i)
++  let pre (i : ℕ) (e : Indicator W.M.Filtration (ZMod (p ^ n))) := e.preimage (P i)
++  have comp (j k : ℕ) (e) : r k (r j e) = r (j + k) e := by
++    dsimp [r]
++    rw [restrict_nsmul_restrict_nsmul, ← pow_add]
++  exact Nightfall.IntegralSpectral.native_metric_torsion (S.part n) r pre
++    (fun i => gc_restrict_preimage _ _)
++    (fun e => Nightfall.IntegralSpectral.restriction_antitone r comp
++      (fun i x => restrict_nsmul_le _) e)
++    (fun e => by simp [r]) comp (fun V => ℓ V.1) n
++    (fun i e => (val_inf_preimage_add e (P i)).symm)
++    (fun i hi V => S.val_part_inf_torsion hi V) j k le U
++
+ theorem restrict_part_pow (sum : j + k = n) (U) :
+     (S.part n U).restrict (P j) = S.part n U ⊓ .torsion _ p n k := by
+-  have killed : (S.part n U).restrict (P j) ≤ .torsion _ p n k := by
+-    rw [le_torsion_iff, restrict_nsmul_restrict_nsmul, ← pow_add, restrict_pow_eq_bot sum.ge]
+-  have nullity : j * ℓ U + val ((S.part n U).restrict (P j)) = (j + k) * ℓ U := by
+-    subst sum
+-    simpa [val_part_inf_torsion, S.val_part] using (S.part (j + k) U).val_inf_preimage_add (P j)
+-  exact eq_of_le_of_val_le (le_inf (restrict_nsmul_le _) killed)
+-    (by linarith [S.val_part_inf_torsion (show k ≤ n by omega) U])
++  have htop : torsion W.M.Filtration p n (j+k) = ⊤ :=
++    top_unique (le_torsion_iff.2 (restrict_pow_eq_bot sum.ge))
++  simpa only [htop, inf_top_eq] using S.restrict_part_truncated sum.le U
+ 
+ variable (n U) in
+ def digitPart : Indicator W.M.Filtration (ZMod (p ^ n)) :=
+@@ -132,25 +144,28 @@
+   eq_of_forall_le_iff fun e => by
+     simp only [le_inf_iff, le_digitPart_iff, Pi.inf_apply, map_inf, forall_and]
+ 
++/-- Exact valuation for nonnested windows, via prefix intersections. -/
++theorem val_digitPart_any (n : ℕ) (U : ℕ → {U : Set ℝ // MeasurableSet U}) :
++    val (S.digitPart n U) = ∑ i ∈ .range n, ℓ ((Nightfall.IntegralSpectral.prefixMeet U i).1) := by
++  let r (i : ℕ) (e : Indicator W.M.Filtration (ZMod (p ^ n))) := e.restrict (P i)
++  let pre (i : ℕ) (e : Indicator W.M.Filtration (ZMod (p ^ n))) := e.preimage (P i)
++  have comp (j k : ℕ) (e) : r k (r j e) = r (j + k) e := by
++    dsimp [r]
++    rw [restrict_nsmul_restrict_nsmul, ← pow_add]
++  exact Nightfall.IntegralSpectral.native_metric_staircase (S.part n) r pre
++    (fun i => gc_restrict_preimage _ _)
++    (fun e => Nightfall.IntegralSpectral.restriction_antitone r comp
++      (fun i x => restrict_nsmul_le _) e)
++    (fun e => by simp [r]) comp (fun V => ℓ V.1) n
++    (fun e => restrict_pow_eq_bot le_rfl)
++    (fun i e => (val_inf_preimage_add e (P i)).symm)
++    (fun k hk V => S.val_part_inf_torsion hk V) U
++
+ variable (n) in
+ theorem val_digitPart (anti : Antitone U) :
+     val (S.digitPart n U) = ∑ i ∈ .range n, ℓ (U i) := by
+-  set L := S.digitPart n U
+-  have step {k} (lt : k < n) :
+-      val (L.restrict (P k)) - val (L.restrict (P (k + 1))) = ℓ (U k) := by
+-    have lower : S.part n (U k) ⊓ .torsion _ p n 1 ≤ L.restrict (P k) := by
+-      obtain ⟨j, sum⟩ : ∃ j, j + k + 1 = n := ⟨n - (k + 1), by omega⟩
+-      rw [← S.restrict_part_pow sum, pow_add, ← restrict_nsmul_restrict_nsmul,
+-        S.restrict_part_pow (k := k + 1) sum]
+-      exact restrict_mono (S.part_inf_torsion_le_digitPart fun i lt => anti (by omega))
+-    have kernel : L.restrict (P k) ⊓ .torsion _ p n 1 = S.part n (U k) ⊓ .torsion _ p n 1 :=
+-      (inf_le_inf_right _ (S.restrict_digitPart_le le_rfl)).antisymm (le_inf lower inf_le_right)
+-    rw [← val_inf_preimage_add _ (P 1), kernel, S.val_part_inf_torsion (by omega),
+-      restrict_nsmul_restrict_nsmul, ← pow_add]
+-    simp
+-  rw [← Finset.sum_congr rfl fun k mem => step (Finset.mem_range.1 mem),
+-    Finset.sum_range_sub' fun k => val (L.restrict (P k))]
+-  simp [restrict_pow_eq_bot, val_bot]
++  rw [S.val_digitPart_any n U]
++  simp [Nightfall.IntegralSpectral.prefix_fixed U anti]
+ 
+ variable (n)
+ 

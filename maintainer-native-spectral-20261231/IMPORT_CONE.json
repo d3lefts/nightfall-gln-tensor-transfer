@@ -1,0 +1,486 @@
+{
+  "pin": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "edges": {
+    "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Defs": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.DigitProfile.Basic",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Steps",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.LeastSaturatingFamily",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Arc.ResidueReduction"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Laws": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Defs",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.PencilFibre"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Vector": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.SpectralMeasure.Laws",
+      "ForMathlib.Polynomial.ProjectiveLine.JetFamily",
+      "ForMathlib.Probability.Shear"
+    ],
+    "ForMathlib.Polynomial.ProjectiveLine.JetFamily": [
+      "ForMathlib.Polynomial.ProjectiveLine.JetMatrix"
+    ],
+    "ForMathlib.Probability.Shear": [
+      "ForMathlib.Probability.Independent"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Arc.ResidueReduction": [
+      "ForMathlib.Probability.Independent"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.DigitProfile.Basic": [
+      "ForMathlib.Analysis.Integral.LayerCake",
+      "ForMathlib.Compatibility02.Zeta"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Steps": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Indicator",
+      "ForMathlib.Analysis.RealVariable.Supergradient"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.LeastSaturatingFamily": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.PencilFibre": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.LeastSaturatingFamily"
+    ],
+    "ForMathlib.Analysis.Integral.LayerCake": [
+      "ForMathlib.Compatibility02.Zeta"
+    ],
+    "ForMathlib.Analysis.RealVariable.Supergradient": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Compatibility02.Zeta": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Polynomial.ProjectiveLine.JetMatrix": [
+      "ForMathlib.LinearAlgebra.Determinant.Pivoting",
+      "ForMathlib.LinearAlgebra.MatrixOnTuples",
+      "ForMathlib.Polynomial.ProjectiveLine.Expansion"
+    ],
+    "ForMathlib.Probability.Independent": [
+      "ForMathlib.Probability.SampleSpace",
+      "ForMathlib.Probability.Balanced"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Indicator": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Lattice",
+      "ForMathlib.ValuedLattice.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Saturation.Basic": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.HarderNarasimhanFibres",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Lattice",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.MaximalNorm",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Superadditivity"
+    ],
+    "ForMathlib.Compatibility02.Lemmas": [
+      "ForMathlib.Compatibility02.ScopedAutomation",
+      "ForMathlib.Compatibility.ShortNames",
+      "ForMathlib.SumInjOnLemmas",
+      "ForMathlib.MatrixLemmas"
+    ],
+    "ForMathlib.LinearAlgebra.Determinant.Pivoting": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.LinearAlgebra.MatrixOnTuples": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Polynomial.ProjectiveLine.Expansion": [
+      "ForMathlib.Polynomial.Homogeneous.Direction"
+    ],
+    "ForMathlib.Probability.Balanced": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Probability.SampleSpace": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.ValuedLattice.Basic": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.HarderNarasimhanFibres": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Lattice",
+      "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.EntropyConeModuloPrime"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Lattice": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Entropy"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.MaximalNorm": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Frobenius"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Superadditivity": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Inequality",
+      "ForMathlib.Polynomial.ProjectiveLine.PrimeFieldPoint"
+    ],
+    "ForMathlib.Compatibility.ShortNames": [
+      "Mathlib",
+      "ForMathlib.Compatibility.Statements"
+    ],
+    "ForMathlib.Compatibility02.ScopedAutomation": [
+      "ForMathlib.Compatibility02.Aliases"
+    ],
+    "ForMathlib.MatrixLemmas": [
+      "Mathlib.LinearAlgebra.Matrix.Hermitian"
+    ],
+    "ForMathlib.Polynomial.Homogeneous.Direction": [
+      "ForMathlib.Polynomial.Homogeneous.Basic",
+      "ForMathlib.Polynomial.Homogeneous.Homogenize"
+    ],
+    "ForMathlib.Polynomial.ProjectiveLine.PrimeFieldPoint": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.SumInjOnLemmas": [
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.EntropyConeModuloPrime": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.CoordinateSums",
+      "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.SelfSimilar"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Entropy": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.SubtractInformation",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.CoordinateSums",
+      "ForMathlib.Analysis.TensorPowerTrick",
+      "ForMathlib.Probability.FibreResampling"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Frobenius": [
+      "ForMathlib.Field.PrimeFieldClosure",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Defs"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Inequality": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Frobenius",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Polynomials"
+    ],
+    "ForMathlib.Analysis.TensorPowerTrick": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Compatibility.Statements": [
+      "Mathlib",
+      "ForMathlib.Compatibility.Declarations"
+    ],
+    "ForMathlib.Compatibility02.Aliases": [
+      "Mathlib"
+    ],
+    "ForMathlib.Field.PrimeFieldClosure": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Polynomial.Homogeneous.Basic": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Polynomial.Homogeneous.Homogenize": [
+      "ForMathlib.Field.Adjoin",
+      "ForMathlib.Compatibility.ShortNames",
+      "ForMathlib.Polynomial.Homogeneous.Basic",
+      "ForMathlib.Polynomial.Multivariate.TotalDegree"
+    ],
+    "ForMathlib.Probability.FibreResampling": [
+      "ForMathlib.Entropy.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.CenteredPoint.SelfSimilar": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Rotation",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.FullContact",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Superadditivity",
+      "ForMathlib.Analysis.RealVariable.Superadditive"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.CoordinateSums": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Order"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.SubtractInformation": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Order"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Defs": [
+      "ForMathlib.CatZeroCone.ConeEstimates",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.ParabolicDegree"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Plane.Polynomials": [
+      "ForMathlib.Polynomial.ProjectiveLine.JetMatrix"
+    ],
+    "ForMathlib.Analysis.RealVariable.Superadditive": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.CatZeroCone.ConeEstimates": [
+      "ForMathlib.CatZeroCone.Opposite"
+    ],
+    "ForMathlib.Compatibility.Declarations": [
+      "Mathlib"
+    ],
+    "ForMathlib.Entropy.Basic": [
+      "ForMathlib.Analysis.SumBounds",
+      "ForMathlib.Entropy.Uniform",
+      "ForMathlib.Probability.Independent"
+    ],
+    "ForMathlib.Field.Adjoin": [
+      "ForMathlib.Field.Automorphism.Galois"
+    ],
+    "ForMathlib.Polynomial.Multivariate.TotalDegree": [
+      "ForMathlib.LinearAlgebra.Determinant.Bounds"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Rotation": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Laws"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Order": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.FullContact": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.HarderNarasimhan.Frobenius"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.ParabolicDegree": [
+      "ForMathlib.CatZeroCone.Gradient",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LocalParabolicDegree",
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.Degree",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.RiemannRoch"
+    ],
+    "ForMathlib.Analysis.SumBounds": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.CatZeroCone.Gradient": [
+      "ForMathlib.CatZeroCone.Associativity",
+      "ForMathlib.CatZeroCone.Projection"
+    ],
+    "ForMathlib.CatZeroCone.Opposite": [
+      "ForMathlib.CatZeroCone.Associativity"
+    ],
+    "ForMathlib.Entropy.Uniform": [
+      "ForMathlib.Probability.Uniform"
+    ],
+    "ForMathlib.Field.Automorphism.Galois": [
+      "ForMathlib.CommutativeAlgebra.IntegralExtension.Conjugate"
+    ],
+    "ForMathlib.LinearAlgebra.Determinant.Bounds": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.RiemannRoch": [
+      "ForMathlib.CatZeroCone.Gradient",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.LocalDegree"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Laws": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Basic",
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Model.ConditionalProjection",
+      "ForMathlib.CatZeroCone.Opposite",
+      "ForMathlib.CatZeroCone.FiniteSum",
+      "ForMathlib.ValuedLattice.RealFiltration.Action",
+      "GaussianModel.AbcAndZeta.Foundations.Filtration.Split"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.Basic": [
+      "ForMathlib.CatZeroCone.Embedding",
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.OppositeInformationPoint"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.Degree": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LimitBundleFiltration"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LocalParabolicDegree": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LimitBundleFiltration",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.LocalDegree"
+    ],
+    "ForMathlib.CatZeroCone.Associativity": [
+      "ForMathlib.CatZeroCone.Basic"
+    ],
+    "ForMathlib.CatZeroCone.Embedding": [
+      "ForMathlib.CatZeroCone.FiniteSum",
+      "ForMathlib.CatZeroCone.Gradient",
+      "ForMathlib.CatZeroCone.Opposite"
+    ],
+    "ForMathlib.CatZeroCone.FiniteSum": [
+      "ForMathlib.CatZeroCone.Associativity"
+    ],
+    "ForMathlib.CatZeroCone.Projection": [
+      "ForMathlib.CatZeroCone.Basic"
+    ],
+    "ForMathlib.CommutativeAlgebra.IntegralExtension.Conjugate": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Probability.Uniform": [
+      "ForMathlib.Combinatorics.Setoid"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Action": [
+      "ForMathlib.ValuedLattice.RealFiltration.Map"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Filtration.Split": [
+      "ForMathlib.ValuedLattice.RealFiltration.Map",
+      "ForMathlib.CatZeroCone.Flat",
+      "ForMathlib.CatZeroCone.Opposite"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.LocalDegree": [
+      "GaussianModel.AbcAndZeta.Foundations.Filtration.LatticePairing",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.WeightedFlag",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.BundleFiltration"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Model.Basic": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Copies",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.GeneratedHom",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.FiltrationMean"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Model.ConditionalProjection": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Copies",
+      "ForMathlib.CatZeroCone.Ultralimit"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.OppositeInformationPoint": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.InformationPoint"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.ParabolicBundle.LimitBundleFiltration": [
+      "ForMathlib.CatZeroCone.Embedding",
+      "ForMathlib.ValuedLattice.RealFiltration.LimitMap",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.BundleFiltration"
+    ],
+    "ForMathlib.CatZeroCone.Basic": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.CatZeroCone.Flat": [
+      "ForMathlib.CatZeroCone.Associativity"
+    ],
+    "ForMathlib.CatZeroCone.Ultralimit": [
+      "ForMathlib.CatZeroCone.Embedding",
+      "ForMathlib.Topology.Ultralimit"
+    ],
+    "ForMathlib.Combinatorics.Setoid": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.LimitMap": [
+      "ForMathlib.CatZeroCone.Ultralimit",
+      "ForMathlib.ValuedLattice.RealFiltration.Map"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Map": [
+      "ForMathlib.CatZeroCone.Embedding",
+      "ForMathlib.ValuedLattice.RealFiltration.IntegerJumps"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Filtration.LatticePairing": [
+      "GaussianModel.AbcAndZeta.Foundations.Filtration.BusemannPairing",
+      "ForMathlib.ValuedLattice.RealFiltration.Action"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.FiltrationMean": [
+      "ForMathlib.CatZeroCone.FiniteSum",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration",
+      "ForMathlib.ValuedLattice.RealFiltration.Inner"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.GeneratedHom": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Completion",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Subquotient"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.BundleFiltration": [
+      "ForMathlib.ValuedLattice.RealFiltration.Rescale",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.HarderNarasimhan",
+      "GaussianModel.AbcAndZeta.Foundations.Filtration.Split"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.WeightedFlag": [
+      "GaussianModel.AbcAndZeta.Foundations.Sections.Parabolic"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Copies": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.InformationPoint": [
+      "GaussianModel.AbcAndZeta.ModuloPrime.Family.EntropyCone",
+      "ForMathlib.Entropy.Basic"
+    ],
+    "ForMathlib.Topology.Ultralimit": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Inner": [
+      "ForMathlib.CatZeroCone.Opposite",
+      "ForMathlib.ValuedLattice.RealFiltration.Sum"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.IntegerJumps": [
+      "ForMathlib.CatZeroCone.FiniteSum",
+      "ForMathlib.ValuedLattice.RealFiltration.Inner"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Rescale": [
+      "ForMathlib.ValuedLattice.RealFiltration.Inner"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Filtration.BusemannPairing": [
+      "ForMathlib.CatZeroCone.ConeEstimates",
+      "ForMathlib.CatZeroCone.Ultralimit"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Completion": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Continuity"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Dimension",
+      "ForMathlib.ValuedLattice.RealFiltration.Map"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Subquotient": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.HarderNarasimhan": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.Parabolic",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.Subbundle"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.Parabolic": [
+      "GaussianModel.AbcAndZeta.Foundations.Sections.Saturated",
+      "ForMathlib.ValuedLattice.RealFiltration.IntegerJumps"
+    ],
+    "GaussianModel.AbcAndZeta.Model.Gaussian.Profile.Basic": [
+      "ForMathlib.Probability.SitePartition"
+    ],
+    "GaussianModel.AbcAndZeta.ModuloPrime.Family.EntropyCone": [
+      "GaussianModel.AbcAndZeta.Model.Gaussian.Model.ConditionalProjection",
+      "ForMathlib.CatZeroCone.FiniteSum"
+    ],
+    "ForMathlib.Probability.SitePartition": [
+      "ForMathlib.Combinatorics.CardBound",
+      "ForMathlib.Combinatorics.Setoid",
+      "ForMathlib.Probability.Independent"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Sum": [
+      "ForMathlib.CatZeroCone.Associativity",
+      "ForMathlib.ValuedLattice.RealFiltration.Lovasz"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Continuity": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Definable"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Dimension": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Continuity"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.Saturated": [
+      "ForMathlib.Polynomial.ProjectiveLine.RationalMap",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Filtration"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.Sections.Subbundle": [
+      "ForMathlib.Analysis.TensorPowerTrick",
+      "ForMathlib.Topology.Ultralimit",
+      "ForMathlib.ValuedLattice.Closure",
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Completion",
+      "GaussianModel.AbcAndZeta.Foundations.Sections.Saturated"
+    ],
+    "ForMathlib.Combinatorics.CardBound": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.Polynomial.ProjectiveLine.RationalMap": [
+      "ForMathlib.Polynomial.ProjectiveLine.JetMatrix"
+    ],
+    "ForMathlib.ValuedLattice.Closure": [
+      "ForMathlib.ValuedLattice.Basic"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Lovasz": [
+      "ForMathlib.ValuedLattice.RealFiltration.Metric"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Definable": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Hom"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Metric": [
+      "ForMathlib.ValuedLattice.RealFiltration.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Hom": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Products",
+      "ForMathlib.LinearAlgebra.Denominator.FractionField"
+    ],
+    "ForMathlib.LinearAlgebra.Denominator.FractionField": [
+      "ForMathlib.Compatibility02.Lemmas"
+    ],
+    "ForMathlib.ValuedLattice.RealFiltration.Basic": [
+      "ForMathlib.ValuedLattice.Basic"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Products": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Operations"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Operations": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Defs"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Defs": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Points"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Points": [
+      "GaussianModel.AbcAndZeta.Foundations.RankModule.Premodule"
+    ],
+    "GaussianModel.AbcAndZeta.Foundations.RankModule.Premodule": [
+      "ForMathlib.LinearAlgebra.MatrixOnTuples",
+      "ForMathlib.ValuedLattice.Basic"
+    ]
+  },
+  "external": [
+    "Mathlib",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.LinearAlgebra.Matrix.Hermitian"
+  ]
+}
