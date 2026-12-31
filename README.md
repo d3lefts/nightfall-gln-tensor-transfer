@@ -59,7 +59,7 @@ A common finite support with the required coefficient witnesses supplies an inje
 
 ## Reading and replay
 
-The mathematical statements are in [Challenge.lean](Challenge.lean). Its proof placeholders let the statements be audited separately. The implementation in [Solution.lean](Solution.lean) imports the actual proofs and has no dependence on Challenge. The [Comparator configuration](comparator.json) selects the exact targets. Concrete definitions are fixed in the statement and are not designated as holes.
+The mathematical statements are in [Challenge.lean](Challenge.lean). Its proof placeholders let the statements be audited separately. The implementation in [Solution.lean](Solution.lean) imports the actual proofs and has no dependence on Challenge. The [Comparator configuration](comparator-transfer7.json) selects the exact targets. Concrete definitions are fixed in the statement and are not designated as holes.
 
 Use Lean 4.36.0 with the committed Lake manifest. The permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
 
@@ -67,7 +67,7 @@ Use Lean 4.36.0 with the committed Lake manifest. The permitted axioms are `prop
 lake exe cache get
 lake build
 lake env leanchecker -v Solution
-lake comparator --config comparator.json
+lake comparator --config comparator-transfer7.json
 ```
 
 The GitHub Actions job calls Palomar's full reusable mechanical workflow at a fixed pipeline commit. Its report is a preflight. The registry separately authenticates the submitter, verifies a pinned public commit, renders the statements and runs an editorial check.
