@@ -1,0 +1,56 @@
+OptimalCubic.lean:29:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OptimalCubic.lean:29:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OptimalCubic.lean:34:21: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OptimalCubic.lean:34:25: warning: Unused tactic linter: `positivity` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OptimalCubic.lean:34:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OptimalCubic.lean:64:15: warning: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [target, h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OptimalCubic.lean:71:39: warning: This simp argument is unused:
+  Fin.zero_eq_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contract, witness, second, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OptimalCubic.lean:71:54: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contract, witness, second, Fin.zero_eq_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OptimalCubic.lean:79:67: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contract, witness, second, Fin.isValue, Fin.reduceFinMk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OptimalCubic.lean:97:20: warning: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pair, target, contract_witness c hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Nightfall.GLN.Optimal.subpower_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.cubic_lower_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.near_below_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.contract_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.witness_annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.witness_detects' depends on axioms: [propext, Classical.choice, Quot.sound]

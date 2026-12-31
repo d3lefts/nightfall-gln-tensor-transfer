@@ -1,0 +1,2 @@
+'Nightfall.GLN.Optimal.scalar_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Optimal.scalar_multi_demand_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

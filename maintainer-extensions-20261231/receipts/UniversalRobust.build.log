@@ -1,0 +1,2 @@
+'Nightfall.GLN.Robust.cover_small_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.universal_robust_tensor47' depends on axioms: [propext, Classical.choice, Quot.sound]

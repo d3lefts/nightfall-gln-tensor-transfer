@@ -1,0 +1,31 @@
+# Optimality of the arithmetic tensor cutoff and demand law
+
+NIGHTFALL Research, 31 December 2026 UTC. Research note and independent Lean receipts; no global priority or upstream acceptance claim. Builds on the immediately preceding robust arithmetic GLN package, included in this archive.
+
+## Exact theorem
+
+For k≥1 factors in the arithmetic-coordinate class of the previous package, the common input exponent s suffices uniformly for every output tensor test of sup height m (m≥2), every common finite ambient and tagged dictionary type, and every characteristic-zero field, **if and only if s≥2k−1**. The first k−1 targets have representations in rationally independent field directions with integral coordinate heights at most m, and every dictionary entry has height at most m. The final target is unrestricted. Every factor's integer test recovery demand at height m^s multiplies to a demand for the tensor at m. This does not identify the optimal exponent of GLN on *arbitrary unbounded-coordinate targets*, where the earlier 4H/7H universal upper bound remains a different theorem.
+
+The exact statement `arithmeticTransfer_iff` quantifies over all real s and all positive arities (Lean writes n+1 factors and exponent 2n+1), and proves both directions with standard axioms only. The earlier full `multi_arithmetic_robust_linear_cutoff` supplies sufficiency. Necessity is a new explicit family of all-integral examples.
+
+## Matching obstruction
+
+For any k and real s<2k−1, choose an integer c≥2k−1 so large that (c+1)^s<c^(2k−1). Put m=c+1, p=2k−1 and use dimension m in every factor. First dictionary consists of chain rows f_i=e_i−c e_{i+1}, i=0,...,p−1, padded by zero tags. Its target is e_p. A bounded integer test annihilating the chain satisfies l_0=c^p l_p, so every such test at height <c^p annihilates the target. Every subsequent dictionary has only copies of the exact integer target g=(c,...,c,1) (c copies of c, then a single last coordinate 1). Thus those factors determine their targets at every height. All target/dictionary entries have absolute value ≤m, and first factor demand one is met without exact span containment.
+
+Construct an output integer tensor test L with entries of magnitude ≤c using recursively defined rowWeight. For a first-coordinate i≤p, put e=p−i. At each remaining index, if e≥2, allow all c non-last coordinates, contributing sum c² against g, and subtract 2 from e. Otherwise require the last coordinate, contributing 1. After the remaining k−1 indices, the residual exponent is at most 1, so the coefficient is 1 or c. First indices >p have row zero. Consequently exact contraction along all other targets equals (c^p,c^(p−1),...,1,0,...). It annihilates all first-chain rows, so every tagged tensor dictionary offer is annihilated, whereas the target tensor pairs to exactly 1. No relaxation or floating calculation is used. For k=2 exponent 3 is sharp even with an actual singleton second dictionary and dimension 4 for the first factor.
+
+## Exact demand law
+
+The multiplicative demand bound is also optimal for arbitrary finite demands independently of the cutoff: use dimension-one scalar targets 1, with q_i live tags (material 1) and all other tags material zero. Each factor detects exactly q_i tags whenever the target is detected. The output scalar unit test detects exactly the product of the demands, by a finite sum/product count. Lean endpoints `scalar_robust` and `scalar_multi_demand_exact` certify this sharpness construction, including zero demands and arbitrary tag-bank size. Tagged rather than distinct material values are essential to the multiplicity interpretation.
+
+## Verification
+
+Four new proof modules: OptimalCubic, OptimalDepth, SharpTransfer, SharpDemand; all build against the previously clean-compiled source suite and pass fresh `leanchecker`. Endpoint list, individual build/axiom/replay receipts, all source and a replay script are supplied. Source theorem inventory now covers both upper and lower bounds for arbitrary k, exact erasure robustness, cubic and arbitrary-depth arithmetic product formulas, and the shared-budget recovery condition with exact max-product convolution. No placeholder or `sorryAx` is accepted.
+
+## Further universal improvement, without the arithmetic-coordinate hypothesis
+
+The older general-field asymmetric GLN transfer had first cutoff m^4 and second m^7, with dictionary and ambient coordinate bounds m. The same Dirichlet kernel argument can do better. Choose N=ceil(2(m^4+1)) and k=ceil(4m log m) rather than taking k quadratic. For m≥10, exact inequalities in `dirichlet_parameter5log` establish k(N−1)≤9m^5 log m and d log(k(N−1)+1)<k log 9 for d≤m. Thus the near-Dirichlet argument at radius 1/[2(m^4+1)] applies using only the second cutoff 9m^5 log m. The full real approximation chain, arbitrary characteristic-zero field coordinate transport, unrestricted dictionary cardinality compression, and GLN matrix adapter are proved in LogTransfer.lean. No bounded coordinates of the actual target are assumed.
+
+At m=exp H, the second log cutoff is exactly **5H+log H+log 9**, first remains 4H, and H≥log 10. The actual GLN coefficient product-formula consumer in LogArithmetic.lean preserves this cutoff and the existing strict arithmetic margin. `logCutoff_le_six` proves 9m^5 log m≤m^6 for m≥32. `logCutoff_asymptotic` proves that for every real δ>0 there is a threshold beyond which the second input need only supply (5+δ)H. The general robust additive demand law q_F+q_G−1 still holds with this improved cutoff, independently certified by LogRobust.lean. These are universal large-height sufficient bounds independent of number of dictionary offers or field degree; the optimal unrestricted-field exponent is not determined (the arithmetic lower examples exclude any common exponent <3). For m<10 the previous 4/7 theorem remains available. The sharper arithmetic-model class's (2k−1)H theorem is still exact.
+
+For example at output H=100, the new sufficient universal second log cutoff is approximately 506.802 rather than 700; at fixed available log cutoff A=700, the new admissible H can be approximately 138.6 rather than 100, where other product-formula hypotheses permit. This is a log test-height comparison, not a runtime assertion or a claimed stronger final RH conclusion.

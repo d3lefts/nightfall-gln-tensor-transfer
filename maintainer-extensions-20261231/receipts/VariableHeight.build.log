@@ -1,0 +1,2 @@
+'Nightfall.GLN.Robust.tensor_count_from_columns_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.arithmetic_robust_tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

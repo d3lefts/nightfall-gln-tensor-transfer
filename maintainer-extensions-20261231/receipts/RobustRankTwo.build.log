@@ -1,0 +1,28 @@
+RobustRankTwo.lean:19:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.detectCount_mono`:
+  [Fintype ι]
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustRankTwo.lean:50:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.intEval_cast`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustRankTwo.lean:53:60: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RobustRankTwo.lean:153:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.rank_two_pair_factorization`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.robust_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.rank_two_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.rank_two_robust_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]

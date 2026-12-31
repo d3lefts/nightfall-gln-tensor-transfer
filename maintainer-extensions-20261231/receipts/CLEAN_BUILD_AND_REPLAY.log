@@ -1,0 +1,278 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+BUILD SharpCos
+SharpCos.lean:36:79: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SharpCos.lean:36:83: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SharpCos.lean:37:58: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SharpCos.lean:36:83: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+SharpCos.lean:37:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Nightfall.GLN.Fourier.cos_le_exp_neg_half_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Fourier.cos_sq_le_exp_neg_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Fourier.pi_gt_312' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SharpBohr
+'Nightfall.GLN.Fourier.Hull.near_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DirichletKernel
+DirichletKernel.lean:49:25: warning: This simp argument is unused:
+  abs_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.norm_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Nightfall.GLN.Fourier.dirichlet_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Fourier.norm_dirichlet_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DirichletApprox
+DirichletApprox.lean:37:62: warning: This simp argument is unused:
+  ← expTwoPiI_pow₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dc, dl, Nat.cast_mul, Int.cast_sub, Int.cast_natCast]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Nightfall.GLN.Fourier.Hull.near_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AsymmetricParameters
+AsymmetricParameters.lean:82:61: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Nightfall.GLN.margin_epsilon_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.asymmetric_fourier_parameter_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.central_binomial_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.epsilon_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.asymmetric_fourier_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DirichletParameters
+DirichletParameters.lean:7:53: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+DirichletParameters.lean:60:33: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DirichletParameters.lean:60:37: warning: Unused tactic linter: `rw [hlog9]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DirichletParameters.lean:60:48: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DirichletParameters.lean:60:52: warning: Unused tactic linter: `linarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DirichletParameters.lean:60:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+DirichletParameters.lean:60:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Nightfall.GLN.dirichlet_parameter7' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AsymmetricContraction
+AsymmetricContraction.lean:34:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.pair_contract_eq_tensorPair`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+AsymmetricContraction.lean:63:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.contraction_bound`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.contraction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.asymmetric_transfer_from_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AsymmetricChain
+AsymmetricChain.lean:16:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.tensorPair_add`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+AsymmetricChain.lean:21:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.tensorPair_sub`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+AsymmetricChain.lean:26:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.tensorPair_smul`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.exists_small_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.centered_generator_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.asymmetric_reals_from_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD FullTransfer
+FullTransfer.lean:116:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.tensorPair_swap`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.central_binomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.rounds_of_hull10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_reals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.hull_tensor_asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SmallDimension
+SmallDimension.lean:35:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+SmallDimension.lean:45:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+SmallDimension.lean:69:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Nightfall.GLN.Fourier.hull_small_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD GLNMatrixAdapter
+'Nightfall.GLN.nearMatrix_iff_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.near_kronecker_asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.near_kronecker_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Compression
+Compression.lean:12:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.compress_hull`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.near_kronecker_asymmetric_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.compress_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_cardinality_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Transfer7
+'Nightfall.GLN.rounds_of_hull7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_field7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.near_kronecker_asymmetric_cardinality_free7' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RobustRankTwo
+RobustRankTwo.lean:19:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.detectCount_mono`:
+  [Fintype ι]
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustRankTwo.lean:50:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.intEval_cast`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RobustRankTwo.lean:53:60: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RobustRankTwo.lean:153:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.rank_two_pair_factorization`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.robust_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.rank_two_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.rank_two_robust_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RankFactor
+RankFactor.lean:11:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.rank_two_factor`:
+  [Fintype ι]
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.rank_two_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.robust_tensor_of_rowrank_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArithmeticRobust
+ArithmeticRobust.lean:59:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.coordinateTest_bound`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ArithmeticRobust.lean:65:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.coordinate_tensor_expansion`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.tensor_count_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.coordinate_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.arithmetic_robust_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD BoundedExpansion
+'Nightfall.GLN.HasBoundedExpansion.kronecker_asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.HasBoundedExpansion.kronecker_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArithmeticRecovery
+'Nightfall.GLN.HasBoundedExpansion.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArithmeticTensor
+'Nightfall.GLN.HasBoundedExpansion.kronecker_unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SplitArithmetic
+'Nightfall.GLN.HasSplitExpansion.kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.HasSplitExpansion.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.split_tensor_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Arithmetic7
+'Nightfall.GLN.near_kronecker_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.HasBoundedExpansion.kronecker_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.HasSplitExpansion.kronecker_cardinality_free7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.split_tensor_product_formula_cardinality_free7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD ArithmeticAdapter
+'Nightfall.GLN.near_kronecker_arithmetic3' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArithmeticProductFormula
+'Nightfall.GLN.HasArithmeticSplitExpansion.kronecker3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.arithmetic_split_tensor_product_formula3' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RobustPrices
+RobustPrices.lean:9:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.robust_erasure`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.robust_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.arithmetic_tensor_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.priced_arithmetic_tensor_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD UniversalRobust
+'Nightfall.GLN.Robust.cover_small_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.universal_robust_tensor47' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD VariableHeight
+'Nightfall.GLN.Robust.tensor_count_from_columns_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.arithmetic_robust_tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+KERNEL RobustRankTwo
+KERNEL RankFactor
+KERNEL ArithmeticRobust
+KERNEL ArithmeticAdapter
+KERNEL ArithmeticProductFormula
+KERNEL RobustPrices
+KERNEL UniversalRobust
+KERNEL VariableHeight
+m=32; primitive annihilator = (65536, 4096, 256, 16, 1) height= 65536
+m^3= 32768 m^4= 1048576 strict applicability beyond 4/7
+16 distinct tensor offers; exact detecting count 4; three losses tolerated, four can fail
+small independent contraction controls: 1846

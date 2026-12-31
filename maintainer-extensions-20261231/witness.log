@@ -1,0 +1,5 @@
+m=32; primitive annihilator = (65536, 4096, 256, 16, 1) height= 65536
+m^3= 32768 m^4= 1048576 strict applicability beyond 4/7
+16 distinct tensor offers; exact detecting count 4; three losses tolerated, four can fail
+small independent contraction controls: 1846
+One shared erasure budget: exact worst joint residual product = 13/100 ; separate local maxima product = 39/25

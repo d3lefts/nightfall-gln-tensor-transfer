@@ -1,0 +1,12 @@
+LogTransfer.lean:13:57: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Nightfall.GLN.dirichlet_parameter5log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.rounds_of_hull5log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.tensor_asymmetric_field5log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.near_kronecker_asymmetric_cardinality_free5log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

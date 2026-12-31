@@ -1,0 +1,15 @@
+ArithmeticRobust.lean:59:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.coordinateTest_bound`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ArithmeticRobust.lean:65:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.coordinate_tensor_expansion`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Nightfall.GLN.Robust.tensor_count_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.coordinate_detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.arithmetic_robust_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]

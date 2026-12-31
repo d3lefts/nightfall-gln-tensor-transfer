@@ -1,0 +1,43 @@
+MultiArithmetic.lean:16:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.multiEval_cons`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MultiArithmetic.lean:69:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.coordinateTest_eval_eq`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MultiArithmetic.lean:108:53: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MultiArithmetic.lean:137:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.tagCount_cons`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MultiArithmetic.lean:158:0: warning: automatically included section variable(s) unused in theorem `Nightfall.GLN.Robust.tagCount_mono_local`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MultiArithmetic.lean:182:52: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tagCount, w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Nightfall.GLN.Robust.multiEval_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.coordinateTest_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.multi_arithmetic_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.multi_arithmetic_robust_linear_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nightfall.GLN.Robust.multi_arithmetic_erasure_linear_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
